@@ -2,16 +2,17 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>ايرن لاب • Gym Tracker V3.2</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ايرن لاب • Gym Tracker V3.8</title>
   <meta name="description" content="تطبيق ويب متكامل لإدارة التمارين الرياضية والإحماء وتتبع التطور في النادي" />
   <meta name="theme-color" id="meta-theme-color" content="#090B10" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="ايرن لاب" />
   <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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" />
   <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
-  <link rel="manifest" id="pwa-manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogItin2YrYsdmGINmE2KfYqCDigKIgR3ltIFRyYWNrZXIgVjMuMiIsICJzaG9ydF9uYW1lIjogItin2YrYsdmGINmE2KfYqCIsICJzdGFydF91cmwiOiAiLiIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjRTlFQ0U0IiwgInRoZW1lX2NvbG9yIjogIiMzRTVBM0YiLCAiZGlyIjogInJ0bCIsICJsYW5nIjogImFyIiwgImljb25zIjogW3sic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBWUFBQUJTM0d3SEFBQUZxVWxFUVZSNG5PM2RPMjhjVlJpSDhWbHJ2d3JDS1pDQTJDZ0VDWVF3QlJJU2NVc1JRdWk0bFNHK3hERWhNWWd1SktTTUVGOGdGRWcwdENCRVFFS2k0ZHNNeFdiRlltZTlzNTV6bVhlZjV5ZU5vaVN6NnpQbnpQKzhzeWNuOXVqVmQxOXJHd2xxM0xiZS8rSmFxOTBBcVNZRElEUURJRFFESUxTeG40RkZaZ1VRbWdFUW1nRVFtZ0VRbWdFUW1sc2hoR1lGRUpvQkVKb0JFSm9CRUpvQkVKcDdnWVJtQlJDYUFSQ2FBUkNhQVJEYXVHbjhGQ3d1VjRHRTVpT1EwQXlBMEF5QTBBeUEwQXlBMEZ3RkVwb1ZRR2dHUUdnR1FHaHVoUkNhRlVCb3JnSUp6UW9nTkFNZ05BTWdOQU1nTkFNZ05GZUJoR1lGRUpvQnFPenV6bzNhVFVCeks4UWdPQWExV0FFcXVydHo4TDlmVlo0QkVOcG9jL3VpOWJlQ2IzWlB6dnFmSHQycTBCSTJLNERRREVBRlQ1djlUL3R6NVdNQWhHWUFDbHMweTFzRnlqSUFRaHR0WEhJVnFKUjdlOTFuOTAvdXVDSlVnaFZBYUN0VkFSNC8rbVh1MzIxdXYxS3dKU2N0TS90UDFhNENRKzdQVkZaaUw5RGpSNzkyT0djeW1KdmJGM00zSjZFNlk3TzYvWGxTK0VlZ0xvUFY1L3dVN3UzZExQcTZQaUwwWjBxaEEzRFd6bzgrYUxrUSszTjAvcDJYUXo0RC9mRkQvMDdmdUpTL2ZOL2Y3eitMZjN6Nzh3UXRPVjJVL2t3dFpBVklNVmdwM3ljNmNuK0dERUFVS1diL2xPK2prOElGSVBVc0UzSFdTb25lbitFQ0VFWHFXZHNxa0ljQkVOcGEyelpOcENPSDFHM01OVnZmMzcrSjdNK2NoeFZBYUd1VGYyNlBkT1NRcm4zZjNzZ3orMDlOM3AvVG43bVBjYVlld1Byb2k4UGFUZEFTZkFRU21nRVFXclh2RHYzZzRIRGhPUi9lV254T0NyWDZZRlU5clQrSE5ONnppbjhHNk5JUng4K3QwVEZLWStqalhmUVJhSm5PU1BFNjFSVmh2SXNGb085RkdZSllvb3gza1FDa3VoaERFRU9rOFhZVlNHalo5d0pGbUxWcjcwZXBlUXpkZzRQRHJOZS9FdDhWb2ovN1lOanlqWStQUUVJekFFSXpBRUl6QUVMeko4VTNNVlpEeUhLT2p4VkFhUDZIbURuKyt2RzMyazFJN3ZtM0w5UnV3dUFZZ0dOVzhjYWZtbDZiUWZpUGowQXpWdm5tbjBXNXppNE13Qk8wbTRKMnZmT01XNWRBc0RkRGxPdk9lWTlhQVlSbUFJUm1BSVJtQUlSbUFJVG1YaUFObm51QnBFd01nTkFNZ05BTWdOQU1nTkRjQzZUQmN5OVFacys5OVZMdEpsUkJ2ZTVaQnVBSjJzMUF1OTU1RE1BTXlrMUJ1YzR1L0MrUngweHZqcjkvK3IxeVM5THp4ai9KQU16aHpjTGdYcURHN3dzMGRPNEZrakl4QUVJekFFSXpBRUx6SjhRMFRXTWZERjIrOFhFVnFIRVZhT2hDcndKOXNMZWYrMHRvaGVXK2Yvd01JTFFpQVVpVllxdEpESkhHdTFnRjZIc3gzdnl4UkJudm9vOUFaNzBvYi82WUlveDM4VldncTd1VGkzdDRkTHZ6dWJtNUNwVFdiSDhPY2J4blZkc05XdU5pVmM5UXg5dFZJS0VaQUtHNUZhSnBtcFI5OFBEb1RyTDNtdWZxN2w3MnI5RlBuSHZLQ3BCWTdwdHorRGQvTE80RmFtS3RBa1ZvYTRRMlRsa0JNbmgvSjg4c25ldDl5UXlBMEF4QUpxbG5hMmYvUE1JRjROeWJHNE4rdjJqby9Sa3VBSkdrbXJXZC9mTlphOXZKcC9aSXgvcFdtbGxtZldzamUxdFRzRC96SFdFclFOOUJTelhvaTF5NTNtLzI3dnY2cnFMMFoycGhBOUEwWisvMHFJT1ZHN0UvMTVxbWJTSWY2MXZubDdyZ3lmbGwyM2psK3U1U2JaeWF2TTcrekhtc3hEZkhuUTdhUHovL3VmQWNMVWJxejlHemI3elkxbTRFeFhkZkhYVSs5NnhWUTh0eEw5QkFPUzVsaFA0UUhNMTduM1diMWJ1ZXAvNE1nTkFNUUdHTFpuZG4vN0lNZ05BTVFBWHpabmxuLy9KY0JSb1F4Nkk4SzBBbGw2L3RudnA3bFdFQWhEWjY1dlVYTEx3VmZmLzFsODNsYXp1MW00RmxCUkNhRlVCb3JnSUp6VWNnb1JrQW9Sa0FvUmtBb1JrQW9ia0tKRFFyZ05EOENURkNzd0lJelFBSXpRQUl6VlVnb1ZrQmhHWUFoR1lBaEdZQWhHWUFoT1lxa05EY0NpRTBINEdFWmdDRVpnQ0VaZ0NFNWlxUTBLd0FRak1BUWpNQVFqTUFRak1BUWh1M0xnTUp6QW9nTkFNZ05BTWdOQU1nTkFNZ05QY0NDYzBLSURRRElEUURJRFFESURRRElMUi9BVzFNZHI4N0ZmSnlBQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FZQUFBRDBlTlQ2QUFBUUVrbEVRVlI0bk8zZFM0OWxWUm5INGQxa2Z4VUREakFxaUlxSnhvQURqQU4wNk1BYk13MXhoa0p6RXdXSk03eU9OTVl2Z0FPTkU2WVNGRXdnVHZ3MngwSFRVTjFRM2FlcTl0bHJ2ZS8vZVpLVEdOSldyZDIxOWpxL3RhcTY5clV2Zi9zcmh3VUFpTEllRHQ3L0FTRE5QYU1IQUFEc1R3QUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFLRFYwNEFCSUk4VEFBQUlKQUFBSUpBQUFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJTkM2TEo0SERBQnAxb1AzZndDSTQxc0FBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJSFd3MkgwRUFDQXZUa0JBSUJBQWdBQUFna0FBQWdrQUFBZ2tBQUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSU5DNkxKNEdCQUJwbkFBQVFDQUJBQUNCMW9QdkFBQkFIQ2NBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUhXdzJIMEVBQ0F2VGtCQUlCQUFnQUFBZ2tBQUFna0FBQWdrQUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQUFBS3R5K0ozQVFOQUdpY0FBQkJJQUFCQUlBRUFBSUVFQUFBRVdnOStCaEFBNGpnQkFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBZ2tBQUFpMEhnNmpod0FBN00wSkFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUJIdnQ2ZWRHRHdFWVJBQUFRQ0FCQUtGdTd2NmRBa0FtQVFBQWdhNDk5SzJIL1NvZ0NQUGEwODkvNUwvOStKY3ZEUmdKTUlvVEFBQUlKQUFnek1mdC91LzAzNEdlQkFBQUJCSUFFT1J1dTN5bkFKQkRBQUJBSUFFQUlZN2QzVHNGZ0F6cndUOENCRzVqWFlEK25BQkFnRjgvYzdGZC9VWC9QRkNQQUFDQVFBSUFtcnZzYnQ0cEFQUW1BQUFna0FDQXhxNjZpM2NLQUgwSkFBQUlKQUNncWExMjcwNEJvQ2NCQUFDQkJBQTB0UFd1M1NrQTlDTUFBQ0NRQUlCbVRyVmJkd29BdlFnQUFBZ2tBS0NSVSsvU25RSkFId0lBQUFJSkFHaGlyOTI1VXdEb1lmWGNiK0NpckJ0UW54TUFhT0EzMS9mZGxlLzkrWUR0Q1FBQUNDUUFvTGhSdTNHbkFGQ2JBQUNBUU5jZWZQeGhQODdEVWQ1Ky9aOUgvOW5QZmZOTEp4d0pOODJ3QzMveTVaZEdEeUdDKzQrdHJhTUh3Tnd1c3VpYzkvK3pHTUhsdVA4NHBXc1BQdjVGSndEYzR1M1gzenpaeC83Y054OCsyY2RPODV2ckw0d2V3Z2VlZlBsbm80ZlFodnVQdlRnQjRBT25YSGh1L3h3V0lyaVYrNCs5K1NGQWxtWFpaL0VaK2ZtNm1XbjN2eXp6amFjYTl4OGpPQUVJTjNJaHNCc2huZnVQa1p3QUJKdGxGekRMT0txWWRiYzk2N2htTmN1OG4yVWM3RThBaEpydHBwOXRQSEJLczgzMzJjYkRQZ1JBb0ZsdjlsbkhOWlBaZDltemoyOEdzODd6V2NmRjZRaUFNTFBmNUxPUEQ2NWk5dms5Ky9qWWxnQUlVdVhtcmpMT3ZWWFpYVmNaNTk2cXpPc3E0K1RxVnMvMXp2RE9YMnZkMUcrLy91Ynk0T04rT3JrcTY4cXQzSC9NeUFrQUZQRGJaMnZ0cXF1TkZ4SUpnQURWZGg4M1ZSMDNuRlYxSGxjZE44Y1RBTTFWdjRtcmozOExWWGZUVmNlOXBlcnp0L3I0dVRNQkFBQ0JCRUJqWGVxOXkzVmNSdlZkZFBYeFgwV1hlZHZsT3Znb0FRQUFnUVFBVEtyTDdybkxkVUEzQXFDcGJzZDIzYTZIM3JyTjEyN1h3dzBDQUNiVWJkZmM3WHFnQXdFQUFJRUVRRU5kait1Nlh0ZnR1dTZXdTE3WDdick8wNjdYbFV3QUFFQWdBUUFUNmI1TDduNTlVSWtBQUlCQUFnQW1rYkk3VHJsT21OM3F1ZDFVWXI3MjRPdFlrNjliTDA0QVlBSy9leTVyVjV4MnZUQWpBUUFBZ1FRQURKYTZHMDY5YnBpRkFBQ0FRUGNzeTJIeDZ2YnFiUFRmN2JhdjlGM3dqZXNmLzNWdy94MXI5Tit0MTVhdmRRR0crZEhQWHh3OUJDQ1Vid0VBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUNnMWZPZHIrNzN6Nys0NmNmNzRVdmJmcnhPekZjWTU2cjNuN1Z5TG40VjhDVnRQWkhQKzlnbU9GQ1p0WEplQXVDQ1RqbVo3L1Q1VEc2Z0VtdmwvQVRBa2ZhZXpPZDlmcE1ibUptMXNnNC9CSGlFMFJQNnJKbkdBbkRXVE92VFRHT1psUUM0Zzk4Ly8rS1VrMmpHTVFHNXJKVTFDWUJ6ekQ1eFpyM2hnQ3l6cjBQV3l2TUpnSTlSYWJKVUdpdlFTNlgxcDlKWTl5SUFBQ0NRQUxoTnhVcXNPR2FndG9yclRzVXhuNUlBT0tQeTVLZzhkcUNXeXV0TjViRnZUUUFBUUNBQjhMNE9WZGpoR29DNWRWaG5PbHpERmdRQUFBUVNBRXV2R3V4MExjQmNPcTB2bmE3bHNnUUFBQVJhUFYrZFNzeFhZQ3ZwNjBuOENjQWZYbmh4OUJBQUdDQjkvWThQQUFCSXRDNUwrQmtJeFppdndKWnkxeFFuQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUmEwNStIVEMzbUs3Q2w1RFhGQ1FBQUJCSUFBQkJJQUFCQUlBRUFBSUhXMFFPQVBiMzd0N2RHRDRISmZmb2JYeGc5Qk5pRkFLQTliL3BjeE5uNUlnYm9UQURRbGpkK3J1cm1IQklDZENRQWFNY2JQMXNUQW5Ua2h3QnB4WnMvcDJSKzBZa0FvSVYzLy9hV3habGRtR2QwSVFBb3o0TE0zZ1FuSFFnQVNyTUlNNUw1UjJVQ0FBQUNDUURLc3Z0aUJ1WWhWUWtBU3JMb01oUHprWXJXNUdjaFU0LzV5cXpNelpxU3YyNzNMTXRoeVg1UnkyRjU3KzkyVzh6bnhyeTBwdFF6K2oxbzNNdTNBQUFna0FDZ2xQZisvcS9SUTRCem1aOVVJZ0FBSUpBQUFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUlKQUFBSXRDWS9DeG1BYk1udmdVNEFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBZ2tBQUFna0FBQWdrQUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBS0NVVDMzOTg2T0hBT2N5UDZsa1haYmdaeUZTa1BuS3pNelBlbksvWm12eXM1Q3A1M0JZbHZzZmUyajU3ei8rUFhvb2NJdjdIM3RvOUJDNGhPVDNRTjhDQUlCQUFvQ1M3TGFZaWZsSVJRS0FzaXk2ek1BOHBDb0JRR2tXWDBZeS82aE1BQUJjZ2pkL3FoTUFsR2NoWm0vbUhCMElBRnE0LzdHSExNcnN3anlqQ3dGQUt4Wm5Uc244b3BOMTlBQmdhemNYYWI4c2lLMTQ0NmNqQVVCYlFvQ3I4c1pQWndLQTlzNHU0bUtBdS9HbVR3b0JRQlNMTzhBTmZnZ1FBQUlKQUFBSUpBQUFJTkNhL0N4azZqRmZnUzBscnlsT0FBQWdrQUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQUFBSUpBQUFJSkFBQUlKQUFBSUJBQWdBQUFna0FBQWkwTGt2d2t4QW95SHdGdHBTN3BqZ0JBSUJBQWdBQUFxM0p6MEplbG1WNTR2cXp5eDlmL3NYb1lYQ2s5UGtLYk9lSjY4K09Ic0pRVGdBQUlKQUFBSUJBQW1EcGRRelU2VnFBdVhSYVh6cGR5MlVKQUFBSUpBRGUxNkVHTzF3RE1MY082MHlIYTlpQ0FBQ0FRQUxnak1wVldIbnNRQzJWMTV2S1k5K2FBTGhOeGNsUmNjeEFiUlhYbllwalBpVUI4REVxVFpKS1l3VjZxYlQrVkJyclhnUkFZU1kwd04xWkt6K2VBRGpIN0JObTl2RUJHV1pmaTJZZjMwZ0M0QTZldVA3c2xKTm54akVCdWF5Vk5RbUFJOHcwaVdZYUM4QlpNNjFQTTQxbFZ1dm9BVlJ4Y3pLTmVuS2d5UXhVWUsyc1F3QmMwTjZUMjJRR0tySld6bS8xZlBYTCtjRXpIMDYyUDcyeTdRUS8rN0c1bGZrSzQxem0vck5XenNzSndBWk1Rb0M3czFiT3hROEJBa0FnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJESUx3S0NnYmIreldnVitlVXdNTVk5eTNKWXZMcTlPaHY5ZDd2dDZ3ZlBYTi80NzZlV0c5Yy8vdXZnL2p2VzZMOWJyeTFmdmdVQUFJRUVBQXlXZWdxUWV0MHdDd0VBQUlFRUFFd2diVGVjZHIwd285WHoxYW5FZk8zQjE3RW1YN2RlbkFEQUpMNy9kTWF1T09VNllYWUNBQUFDQ1FDWVNQZmRjZmZyZzBvRUFBQUVFZ0F3bWE2NzVLN1hCVlVKZ0lZKytiVUhSdy9oSkxwZUY3MTBuYWRkcnl1WkFJQUpkZHN0ZDdzZTZFQUFBRUFnQWRCVXQrTzZidGR6akM2NzVpN1hjUkhkNW11MzYrRUdBUUFBZ1FRQVRLejY3cm42K0tFekFkQllsMk83THRkQmxpN3p0c3QxOEZFQ0FDWlhkUmRkZGR5UVFnQTBWNzNlcTQrZmJOWG5iL1h4YzJjQ0lFRFZtN2pxdUUraDJtNjYybmhQcWVvOHJqcHVqcmQ2dmpPek1qZnI4cldyejlld1B5Y0FJZTU3dEZiTlZ4dnZIcjczMHhxNzZpcmozRk8xK1Z4dHZGeU9BQWhTNWFhdU1rNjRpQ3J6dXNvNHVUb0JFR2IybTN2MjhZMDIrKzU2OXZHTk52djhubjE4YkVzQUJKcjFKcDkxWExDbFdlZjVyT1BpZEFSQXFObHU5dG5HTTdOWmQ5bXpqbXRHczgzMzJjYkRQZ1JBc0ZsdStsbkdBWHVhWmQ3UE1nNzJkKzNlUng3d2p6MVkvdmZHTzd0L1RndlAxZno1MVpkSEQrRURkdjlYNC81akJDY0FMTXV5LzJKZzhZRVB1ZjhZNGRxOWozeldDUUMzK044Yi96blp4Nzd2MFFkTzlyRVQvZm5WVjBZUFlmbmVUNThaUFlSVzNIL3NaUjA5QU9aemRwSFlZakd5Nk1EeDNIL3N4UWtBUjd2SVltVFIyYy9JVXdDNy8vMjQvOWlhRXdDT1psR0JjZHgvYk0wUEFVSnhvM2JoZHY5UW13QUFnRUFDQUJyWWV6ZHU5dy8xclo3NURGeVVkUVBxY3dJQVRYejNKL3ZzeXZmNlBNQnBDUUFBQ0NRQW9KRlQ3ODd0L3FFUEFRQUFnUVFBTkhPcVhicmRQL1FpQUFBZ2tBQ0FocmJlcmR2OVF6OENBQUFDQ1FCb2FxdGR1OTAvOUNRQUFDQ1FBSURHcnJwN3QvdUh2Z1FBQUFRU0FORGNaWGZ4ZHYvUW13QUFnRUFDQUFKY2REZHY5dy85clo3ckRkek91Z0Q5T1FHQUVOOTU2cmhkL2JGL0RxaE5BQUJBSUFFQVFlNjJ1N2Y3aHh3Q0FBQUNDUUFJYzk0dTMrNGZzZ2dBQUFoMDdSTmYvWXgvOEFPQi92S3JYMzd3djcvejFOTURSd0tNNEFRQUFBSUpBQWgxYzlkdjl3K1pCQUFBQlBJekFBQVF5QWtBQUFRU0FBQVFTQUFBUUNBQkFBQ0JWcy85Qm9BOFRnQUFJSkFBQUlCQUFnQUFBZ2tBQUFna0FBQWdrQUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQUFBSUpBQUFJSkFBQUlKQUFBSUJBQWdBQUFxMkh3K2doQUFCN2N3SUFBSUVFQUFBRUVnQUFFRWdBQUVDZ2RWbjhGQ0FBcEhFQ0FBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVJhRDM0VE1BREVjUUlBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFR2c5SEVZUEFRRFlteE1BQUFna0FBQWcwTG9zdmdjQUFHbWNBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCb1BYZ1dFQURFY1FJQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUdnOUhFWVBBUURZMjdvc0NnQUEwdmdXQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVHZzllQm93QU1SeEFnQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUTZQOG5jMWhkU3BGU3ZBQUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifV19" />
+  <link rel="manifest" id="pwa-manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogItin2YrYsdmGINmE2KfYqCDigKIgR3ltIFRyYWNrZXIgVjMuOCIsICJzaG9ydF9uYW1lIjogItin2YrYsdmGINmE2KfYqCIsICJzdGFydF91cmwiOiAiLi8iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgImJhY2tncm91bmRfY29sb3IiOiAiI0U5RUNFNCIsICJ0aGVtZV9jb2xvciI6ICIjM0U1QTNGIiwgImRpciI6ICJydGwiLCAibGFuZyI6ICJhciIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQVlBQUFCUzNHd0hBQUFGcVVsRVFWUjRuTzNkTzI4Y1ZSaUg4VmxydndyQ0taQ0EyQ2dFQ1lRd0JSSVNjVXNSUXVpNGxTRyt4REVoTVlndUpLU01FRjhnRkVnMHRDQkVRRUtpNGRzTXhXYkZZbWU5czU1em1YZWY1eWVOb2lTejZ6UG56UCs4c3ljbjl1alZkMTlyR3dscTNMYmUvK0phcTkwQXFTWURJRFFESURRRElMU3huNEZGWmdVUW1nRVFtZ0VRbWdFUW1nRVFtbHNoaEdZRkVKb0JFSm9CRUpvQkVKb0JFSnA3Z1lSbUJSQ2FBUkNhQVJDYUFSRGF1R244RkN3dVY0R0U1aU9RMEF5QTBBeUEwQXlBMEF5QTBGd0ZFcG9WUUdnR1FHZ0dRR2h1aFJDYUZVQm9yZ0lKelFvZ05BTWdOQU1nTkFNZ05BTWdORmVCaEdZRkVKb0JxT3p1em8zYVRVQnpLOFFnT0FhMVdBRXF1cnR6OEw5ZlZaNEJFTnBvYy91aTliZUNiM1pQenZxZkh0MnEwQkkySzREUURFQUZUNXY5VC90ejVXTUFoR1lBQ2xzMHkxc0Z5aklBUWh0dFhISVZxSlI3ZTkxbjkwL3V1Q0pVZ2hWQWFDdFZBUjQvK21YdTMyMXV2MUt3SlNjdE0vdFAxYTRDUSs3UFZGWmlMOURqUjc5Mk9HY3ltSnZiRjNNM0o2RTZZN082L1hsUytFZWdMb1BWNS93VTd1M2RMUHE2UGlMMFowcWhBM0RXem84K2FMa1ErM04wL3AyWFF6NEQvZkZELzA3ZnVKUy9mTi9mN3orTGYzejc4d1F0T1YyVS9rd3RaQVZJTVZncDN5YzZjbitHREVBVUtXYi9sTytqazhJRklQVXNFM0hXU29uZW4rRUNFRVhxV2RzcWtJY0JFTnBhMnpaTnBDT0gxRzNNTlZ2ZjM3K0o3TStjaHhWQWFHdVRmMjZQZE9TUXJuM2Yzc2d6KzA5TjNwL1RuN21QY2FZZXdQcm9pOFBhVGRBU2ZBUVNtZ0VRV3JYdkR2M2c0SERoT1IvZVdueE9Dclg2WUZVOXJUK0hOTjZ6aW44RzZOSVJ4OCt0MFRGS1krampYZlFSYUpuT1NQRTYxUlZodklzRm9POUZHWUpZb294M2tRQ2t1aGhERUVPazhYWVZTR2paOXdKRm1MVnI3MGVwZVF6ZGc0UERyTmUvRXQ4Vm9qLzdZTmp5alkrUFFFSXpBRUl6QUVJekFFTHpKOFUzTVZaRHlIS09qeFZBYVA2SG1EbisrdkczMmsxSTd2bTNMOVJ1d3VBWWdHTlc4Y2FmbWw2YlFmaVBqMEF6VnZubW4wVzV6aTRNd0JPMG00SjJ2Zk9NVzVkQXNEZERsT3ZPZVk5YUFZUm1BSVJtQUlSbUFJUm1BSVRtWGlBTm5udUJwRXdNZ05BTWdOQU1nTkFNZ05EY0M2VEJjeTlRWnMrOTlWTHRKbFJCdmU1WkJ1QUoyczFBdTk1NURNQU15azFCdWM0dS9DK1J4MHh2anI5LytyMXlTOUx6eGovSkFNemh6Y0xnWHFERzd3czBkTzRGa2pJeEFFSXpBRUl6QUVMeko4UTBUV01mREYyKzhYRVZxSEVWYU9oQ3J3SjlzTGVmKzB0b2hlVytmL3dNSUxRaUFVaVZZcXRKREpIR3UxZ0Y2SHN4M3Z5eFJCbnZvbzlBWjcwb2IvNllJb3gzOFZXZ3E3dVRpM3Q0ZEx2enVibTVDcFRXYkg4T2NieG5WZHNOV3VOaVZjOVF4OXRWSUtFWkFLRzVGYUpwbXBSOThQRG9UckwzbXVmcTdsNzJyOUZQbkh2S0NwQlk3cHR6K0RkL0xPNEZhbUt0QWtWb2E0UTJUbGtCTW5oL0o4OHNuZXQ5eVF5QTBBeEFKcWxuYTJmL1BNSUY0TnliRzROK3Yyam8vUmt1QUpHa21yV2QvZk5aYTl2SnAvWkl4L3BXbWxsbWZXc2plMXRUc0QvekhXRXJRTjlCU3pYb2kxeTUzbS8yN3Z2NnJxTDBaMnBoQTlBMForLzBxSU9WRzdFLzE1cW1iU0lmNjF2bmw3cmd5ZmxsMjNqbCt1NVNiWnlhdk03K3pIbXN4RGZIblE3YVB6Ly91ZkFjTFVicXo5R3piN3pZMW00RXhYZGZIWFUrOTZ4VlE4dHhMOUJBT1M1bGhQNFFITTE3bjNXYjFidWVwLzRNZ05BTVFHR0xabmRuLzdJTWdOQU1RQVh6Wm5sbi8vSmNCUm9ReDZJOEswQWxsNi90bnZwN2xXRUFoRFo2NXZVWExMd1ZmZi8xbDgzbGF6dTFtNEZsQlJDYUZVQm9yZ0lKelVjZ29Sa0FvUmtBb1JrQW9Sa0FvYmtLSkRRcmdORDhDVEZDc3dJSXpRQUl6UUFJelZVZ29Wa0JoR1lBaEdZQWhHWUFoR1lBaE9ZcWtORGNDaUUwSDRHRVpnQ0VaZ0NFWmdDRTVpcVEwS3dBUWpNQVFqTUFRak1BUWpNQVFodTNMZ01KekFvZ05BTWdOQU1nTkFNZ05BTWdOUGNDQ2MwS0lEUURJRFFESURRRElEUURJTFIvQVcxTWRyODdGZkp5QUFBQUFFbEZUa1N1UW1DQyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIn0sIHsic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBZ0FBQUFJQUNBWUFBQUQwZU5UNkFBQVFFa2xFUVZSNG5PM2RTNDlsVlJuSDRkMWtmeFVERGpBcWlJcUp4b0FEakFOMDZNQWJNdzF4aGtKekV3V0pNN3lPTk1ZdmdBT05FNllTRkV3Z1R2dzJ4MEhUVU4xUTNhZXE5dGxydmUvL2VaS1RHTkpXcmQyMTlqcS90YXE2OXJVdmYvc3Jod1VBaUxJZUR0Ny9BU0ROUGFNSEFBRHNUd0FBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRS0RWMDRBQklJOFRBQUFJSkFBQUlKQUFBSUJBQWdBQUFna0FBQWdrQUFBZ2tBQUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSU5DNkxKNEhEQUJwMW9QM2Z3Q0k0MXNBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUhXdzJIMEVBQ0F2VGtCQUlCQUFnQUFBZ2tBQUFna0FBQWdrQUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQUFBSUpBQUFJSkFBQUlOQzZMSjRHQkFCcG5BQUFRQ0FCQUFDQjFvUHZBQUJBSENjQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlIV3cySDBFQUNBdlRrQkFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUt0eStKM0FRTkFHaWNBQUJCSUFBQkFJQUVBQUlFRUFBQUVXZzkrQmhBQTRqZ0JBSUJBQWdBQUFna0FBQWdrQUFBZ2tBQUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSUpBQUFJQkFBZ0FBQWdrQUFBaTBIZzZqaHdBQTdNMEpBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFCSHZ0NmVkR0R3RVlSQUFBUUNBQkFLRnU3djZkQWtBbUFRQUFnYTQ5OUsySC9Tb2dDUFBhMDg5LzVMLzkrSmN2RFJnSk1Jb1RBQUFJSkFBZ3pNZnQvdS8wMzRHZUJBQUFCQklBRU9SdXUzeW5BSkJEQUFCQUlBRUFJWTdkM1RzRmdBenJ3VDhDQkc1alhZRCtuQUJBZ0Y4L2M3RmQvVVgvUEZDUEFBQ0FRQUlBbXJ2c2J0NHBBUFFtQUFBZ2tBQ0F4cTY2aTNjS0FIMEpBQUFJSkFDZ3FhMTI3MDRCb0NjQkFBQ0JCQUEwdFBXdTNTa0E5Q01BQUNDUUFJQm1UclZiZHdvQXZRZ0FBQWdrQUtDUlUrL1NuUUpBSHdJQUFBSUpBR2hpcjkyNVV3RG9ZZlhjYitDaXJCdFFueE1BYU9BMzEvZmRsZS85K1lEdENRQUFDQ1FBb0xoUnUzR25BRkNiQUFDQVFOY2VmUHhoUDg3RFVkNSsvWjlILzluUGZmTkxKeHdKTjgyd0MzL3k1WmRHRHlHQys0K3RyYU1Id053dXN1aWM5Lyt6R01IbHVQODRwV3NQUHY1Rkp3RGM0dTNYM3p6WngvN2NOeDgrMmNkTzg1dnJMNHdld2dlZWZQbG5vNGZRaHZ1UHZUZ0I0QU9uWEhodS94d1dJcmlWKzQrOStTRkFsbVhaWi9FWitmbTZtV24zdnl6emphY2E5eDhqT0FFSU4zSWhzQnNobmZ1UGtad0FCSnRsRnpETE9LcVlkYmM5NjdobU5jdThuMlVjN0U4QWhKcnRwcDl0UEhCS3M4MzMyY2JEUGdSQW9GbHY5bG5ITlpQWmQ5bXpqMjhHczg3eldjZkY2UWlBTUxQZjVMT1BENjVpOXZrOSsvallsZ0FJVXVYbXJqTE92VlhaWFZjWjU5NnF6T3NxNCtUcVZzLzF6dkRPWDJ2ZDFHKy8vdWJ5NE9OK09ya3E2OHF0M0gvTXlBa0FGUERiWjJ2dHFxdU5GeElKZ0FEVmRoODNWUjAzbkZWMUhsY2ROOGNUQU0xVnY0bXJqMzhMVlhmVFZjZTlwZXJ6dC9yNHVUTUJBQUNCQkVCalhlcTl5M1ZjUnZWZGRQWHhYMFdYZWR2bE92Z29BUUFBZ1FRQVRLckw3cm5MZFVBM0FxQ3Bic2QyM2E2SDNyck4xMjdYd3cwQ0FDYlViZGZjN1hxZ0F3RUFBSUVFUUVOZGordTZYdGZ0dXU2V3UxN1g3YnJPMDY3WGxVd0FBRUFnQVFBVDZiNUw3bjU5VUlrQUFJQkFBZ0Fta2JJN1RybE9tTjNxdWQxVVlyNzI0T3RZazY5YkwwNEFZQUsvZXk1clY1eDJ2VEFqQVFBQWdRUUFESmE2RzA2OWJwaUZBQUNBUVBjc3kySHg2dmJxYlBUZjdiYXY5RjN3amVzZi8zVncveDFyOU4rdDE1YXZkUUdHK2RIUFh4dzlCQ0NVYndFQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVDZzFmT2RyKzczejcrNDZjZjc0VXZiZnJ4T3pGY1k1NnIzbjdWeUxuNFY4Q1Z0UFpIUCs5Z21PRkNadFhKZUF1Q0NUam1aNy9UNVRHNmdFbXZsL0FUQWtmYWV6T2Q5ZnBNYm1KbTFzZzQvQkhpRTBSUDZySm5HQW5EV1RPdlRUR09abFFDNGc5OC8vK0tVazJqR01RRzVySlUxQ1lCenpENXhacjNoZ0N5enIwUFd5dk1KZ0k5UmFiSlVHaXZRUzZYMXA5Slk5eUlBQUNDUUFMaE54VXFzT0dhZ3RvcnJUc1V4bjVJQU9LUHk1S2c4ZHFDV3l1dE41YkZ2VFFBQVFDQUI4TDRPVmRqaEdvQzVkVmhuT2x6REZnUUFBQVFTQUV1dkd1eDBMY0JjT3Ewdm5hN2xzZ1FBQUFSYVBWK2RTc3hYWUN2cDYwbjhDY0FmWG5oeDlCQUFHQ0I5L1k4UEFBQkl0QzVMK0JrSXhaaXZ3Slp5MXhRbkFBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVJhMDUrSFRDM21LN0NsNURYRkNRQUFCQklBQUJCSUFBQkFJQUVBQUlIVzBRT0FQYjM3dDdkR0Q0SEpmZm9iWHhnOUJOaUZBS0E5Yi9wY3hObjVJZ2JvVEFEUWxqZCtydXJtSEJJQ2RDUUFhTWNiUDFzVEFuVGtod0JweFpzL3AyUiswWWtBb0lWMy8vYVd4WmxkbUdkMElRQW96NExNM2dRbkhRZ0FTck1JTTVMNVIyVUNBQUFDQ1FES3N2dGlCdVloVlFrQVNyTG9NaFB6a1lyVzVHY2hVNC81eXF6TXpacVN2MjczTE10aHlYNVJ5MkY1Nys5Mlc4em54cnkwcHRReitqMW8zTXUzQUFBZ2tBQ2dsUGYrL3EvUlE0QnptWjlVSWdBQUlKQUFBSUJBQWdBQUFna0FBQWdrQUFBZ2tBQUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUl0Q1kvQ3htQWJNbnZnVTRBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSUpBQUFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUtDVVQzMzk4Nk9IQU9jeVA2bGtYWmJnWnlGU2tQbkt6TXpQZW5LL1ptdnlzNUNwNTNCWWx2c2ZlMmo1N3ovK1BYb29jSXY3SDN0bzlCQzRoT1QzUU44Q0FJQkFBb0NTN0xhWWlmbElSUUtBc2l5NnpNQThwQ29CUUdrV1gwWXkvNmhNQUFCY2dqZC9xaE1BbEdjaFptL21IQjBJQUZxNC83R0hMTXJzd2p5akN3RkFLeFpuVHNuOG9wTjE5QUJnYXpjWGFiOHNpSzE0NDZjakFVQmJRb0NyOHNaUFp3S0E5czR1NG1LQXUvR21Ud29CUUJTTE84QU5mZ2dRQUFJSkFBQUlKQUFBSU5DYS9DeGs2akZmZ1MwbHJ5bE9BQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBZ2tBQUFpMExrdndreEFveUh3RnRwUzdwamdCQUlCQUFnQUFBcTNKejBKZWxtVjU0dnF6eXg5Zi9zWG9ZWENrOVBrS2JPZUo2OCtPSHNKUVRnQUFJSkFBQUlCQUFtRHBkUXpVNlZxQXVYUmFYenBkeTJVSkFBQUlKQURlMTZFR08xd0RNTGNPNjB5SGE5aUNBQUNBUUFMZ2pNcFZXSG5zUUMyVjE1dktZOSthQUxoTnhjbFJjY3hBYlJYWG5ZcGpQaVVCOERFcVRaSktZd1Y2cWJUK1ZCcnJYZ1JBWVNZMHdOMVpLeitlQURqSDdCTm05dkVCR1daZmkyWWYzMGdDNEE2ZXVQN3NsSk5ueGpFQnVheVZOUW1BSTh3MGlXWWFDOEJaTTYxUE00MWxWdXZvQVZSeGN6S05lbktneVF4VVlLMnNRd0JjME42VDIyUUdLckpXem0vMWZQWEwrY0V6SDA2MlA3Mnk3UVEvKzdHNWxma0s0MXptL3JOV3pzc0p3QVpNUW9DN3MxYk94UThCQWtBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCRElMd0tDZ2JiK3pXZ1YrZVV3TU1ZOXkzSll2THE5T2h2OWQ3dnQ2d2ZQWE4vNDc2ZVdHOWMvL3V2Zy9qdlc2TDlicnkxZnZnVUFBSUVFQUF5V2VncVFldDB3Q3dFQUFJRUVBRXdnYlRlY2RyMHdvOVh6MWFuRWZPM0IxN0VtWDdkZW5BREFKTDcvZE1hdU9PVTZZWFlDQUFBQ0NRQ1lTUGZkY2Zmcmcwb0VBQUFFRWdBd21hNjc1SzdYQlZVSmdJWSsrYlVIUncvaEpMcGVGNzEwbmFkZHJ5dVpBSUFKZGRzdGQ3c2U2RUFBQUVBZ0FkQlV0K082YnRkempDNjc1aTdYY1JIZDVtdTM2K0VHQVFBQWdRUUFUS3o2N3JuNitLRXpBZEJZbDJPN0x0ZEJsaTd6dHN0MThGRUNBQ1pYZFJkZGRkeVFRZ0EwVjczZXE0K2ZiTlhuYi9YeGMyY0NJRURWbTdqcXVFK2gybTY2Mm5oUHFlbzhyanB1anJkNnZqT3pNamZyOHJXcno5ZXdQeWNBSWU1N3RGYk5WeHZ2SHI3MzB4cTc2aXJqM0ZPMStWeHR2RnlPQUFoUzVhYXVNazY0aUNyenVzbzR1VG9CRUdiMm0zdjI4WTAyKys1Njl2R05OdnY4bm4xOGJFc0FCSnIxSnA5MVhMQ2xXZWY1ck9QaWRBUkFxTmx1OXRuR003TlpkOW16am10R3M4MzMyY2JEUGdSQXNGbHUrbG5HQVh1YVpkN1BNZzcyZCszZVJ4N3dqejFZL3ZmR083dC9UZ3ZQMWZ6NTFaZEhEK0VEZHY5WDQvNWpCQ2NBTE11eS8ySmc4WUVQdWY4WTRkcTlqM3pXQ1FDMytOOGIvem5aeDc3djBRZE85ckVUL2ZuVlYwWVBZZm5lVDU4WlBZUlczSC9zWlIwOUFPWnpkcEhZWWpHeTZNRHgzSC9zeFFrQVI3dklZbVRSMmMvSVV3QzcvLzI0LzlpYUV3Q09abEdCY2R4L2JNMFBBVUp4bzNiaGR2OVFtd0FBZ0VBQ0FCclllemR1OXcvMXJaNzVERnlVZFFQcWN3SUFUWHozSi92c3l2ZjZQTUJwQ1FBQUNDUUFvSkZUNzg3dC9xRVBBUUFBZ1FRQU5IT3FYYnJkUC9RaUFBQWdrQUNBaHJiZXJkdjlRejhDQUFBQ0NRQm9hcXRkdTkwLzlDUUFBQ0NRQUlER3JycDd0L3VIdmdRQUFBUVNBTkRjWlhmeGR2L1Ftd0FBZ0VBQ0FBSmNkRGR2OXcvOXJaN3JEZHpPdWdEOU9RR0FFTjk1NnJoZC9iRi9EcWhOQUFCQUlBRUFRZTYydTdmN2h4d0NBQUFDQ1FBSWM5NHUzKzRmc2dnQUFBaDA3Uk5mL1l4LzhBT0IvdktyWDM3d3Y3L3oxTk1EUndLTTRBUUFBQUlKQUFoMWM5ZHY5dytaQkFBQUJQSXpBQUFReUFrQUFBUVNBQUFRU0FBQVFDQUJBQUNCVnMvOUJvQThUZ0FBSUpBQUFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBcTJIdytnaEFBQjdjd0lBQUlFRUFBQUVFZ0FBRUVnQUFFQ2dkVm44RkNBQXBIRUNBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFSYUQzNFRNQURFY1FJQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUdnOUhFWVBBUURZbXhNQUFBZ2tBQUFnMExvc3ZnY0FBR21jQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQm9QWGdXRUFERWNRSUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVHZzlIRVlQQVFEWTI3b3NDZ0FBMHZnV0FBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFR2c5ZUJvd0FNUnhBZ0FBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVE2UDhuYzFoZFNwRlN2QUFBQUFCSlJVNUVya0pnZ2c9PSIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIn1dLCAiZGVzY3JpcHRpb24iOiAi2KrYt9io2YrZgiDZiNmK2Kgg2YXYqtmD2KfZhdmEINmE2KXYr9in2LHYqSDYp9mE2KrZhdin2LHZitmGINin2YTYsdmK2KfYttmK2Kkg2YjYp9mE2KXYrdmF2KfYoSDZiNiq2KrYqNi5INin2YTYqti32YjYsSDZgdmKINin2YTZhtin2K/ZiiIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdC1wcmltYXJ5IiwgInNjb3BlIjogIi4vIn0=" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -108,14 +109,38 @@
       color-scheme: light;
     }
 
-    html, body {
+    html {
+      background-color: var(--bg-app);
+      height: auto;
+      overflow-y: auto;
+      -webkit-text-size-adjust: 100%;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
       background-color: var(--bg-app);
       color: var(--text-main);
-      font-family: 'Tajawal', 'Inter', system-ui, sans-serif;
+      font-family: 'Tajawal', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: clamp(14px, 0.35vw + 13px, 16px);
+      line-height: 1.55;
       -webkit-tap-highlight-color: transparent;
-      overscroll-behavior-y: none;
-      min-height: 100dvh;
+      overflow-x: clip;
+      min-height: 100%;
       transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    h1, h2, h3, h4, p, span, button, a {
+      overflow-wrap: break-word;
+    }
+
+    .day-tile-btn {
+      min-height: 64px;
+    }
+    .en-num {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
     }
 
     .app-card {
@@ -172,7 +197,7 @@
 
     .tabular-nums {
       font-variant-numeric: tabular-nums;
-      font-family: 'Inter', 'Tajawal', sans-serif;
+      font-family: 'Inter', system-ui, -apple-system, 'Tajawal', sans-serif;
     }
 
     .glass-header {
@@ -345,7 +370,7 @@
 
   <!-- Top App Bar (2-Row Mobile / 1-Row Desktop) -->
   <header class="glass-header sticky top-0 z-40 border-b">
-    <div class="max-w-5xl mx-auto px-4 py-2.5 md:py-0 md:h-16 flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 md:gap-3">
+    <div class="max-w-6xl mx-auto px-3.5 sm:px-5 py-2.5 md:py-0 md:h-16 flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 md:gap-3">
       <!-- Row 1: Logo + Full App Name + Version Badge -->
       <div class="flex items-center gap-2.5 min-w-0">
         <div class="w-10 h-10 md:w-11 md:h-11 rounded-xl overflow-hidden border border-emerald-500/40 shadow-lg shadow-emerald-500/20 shrink-0 flex items-center justify-center" style="background: linear-gradient(135deg, var(--logo-bg-1), var(--logo-bg-2));">
@@ -362,7 +387,7 @@
         <div class="min-w-0 flex-1">
           <div class="flex items-center gap-2 flex-wrap">
             <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">ايرن لاب <span class="text-slate-500 dark:text-slate-400 font-semibold text-xs sm:text-sm">• Gym Tracker</span></h1>
-            <span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30 tabular-nums shrink-0">V3.2</span>
+            <span lang="en" dir="ltr" class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30 tabular-nums shrink-0">V3.8</span>
           </div>
           <p id="header-date-label" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate"></p>
         </div>
@@ -403,7 +428,7 @@
   </header>
 
   <!-- Main Content Container -->
-  <main class="max-w-5xl mx-auto px-4 pt-5 pb-36 md:pb-28">
+  <main class="max-w-6xl mx-auto px-3.5 sm:px-5 pt-4 sm:pt-5 pb-28 md:pb-24">
     <div id="view-onboarding" class="view-section hidden"></div>
     <div id="view-schedule" class="view-section hidden"></div>
     <div id="view-workout" class="view-section hidden"></div>
@@ -882,13 +907,13 @@
       ];
 
       const DAYS_ORDER = [
-        { id: 'sat', jsDay: 6, ar: 'السبت',   short: 'سبت' },
-        { id: 'sun', jsDay: 0, ar: 'الأحد',   short: 'أحد' },
-        { id: 'mon', jsDay: 1, ar: 'الإثنين', short: 'إثنين' },
+        { id: 'sun', jsDay: 0, ar: 'الأحد',    short: 'أحد' },
+        { id: 'mon', jsDay: 1, ar: 'الإثنين',  short: 'إثنين' },
         { id: 'tue', jsDay: 2, ar: 'الثلاثاء', short: 'ثلاثاء' },
         { id: 'wed', jsDay: 3, ar: 'الأربعاء', short: 'أربعاء' },
-        { id: 'thu', jsDay: 4, ar: 'الخميس',  short: 'خميس' },
-        { id: 'fri', jsDay: 5, ar: 'الجمعة',  short: 'جمعة' }
+        { id: 'thu', jsDay: 4, ar: 'الخميس',   short: 'خميس' },
+        { id: 'fri', jsDay: 5, ar: 'الجمعة',   short: 'جمعة' },
+        { id: 'sat', jsDay: 6, ar: 'السبت',    short: 'سبت' }
       ];
 
       const PROGRAM_TEMPLATES = [
@@ -1176,7 +1201,7 @@
 
       function createFreshState() {
         return {
-          version: '2.4',
+          version: '3.8',
           setupCompleted: false,
           selectedSplit: 'ppl',
           preferredCardio: 'treadmill',
@@ -1354,7 +1379,131 @@
       }
 
       function toEnDigits(val) {
-        return String(val == null ? '' : val).replace(/[٠-٩]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+        return String(val == null ? '' : val)
+          .replace(/[٠-٩]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+          .replace(/[۰-۹]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)));
+      }
+
+      function sanitizeNumericStr(raw, allowDecimal) {
+        let s = toEnDigits(raw).replace(/،/g, '.').replace(/,/g, '.');
+        if (allowDecimal) {
+          s = s.replace(/[^0-9.]/g, '');
+          const parts = s.split('.');
+          if (parts.length > 2) s = parts[0] + '.' + parts.slice(1).join('');
+        } else {
+          s = s.replace(/[^0-9]/g, '');
+        }
+        return s;
+      }
+
+      // ---- PWA Installability (Samsung Internet / Chrome / GitHub Pages) ----
+      let deferredInstallPrompt = null;
+      let isStandalonePWA = false;
+
+      function setupInstallablePWA() {
+        try {
+          isStandalonePWA = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+          if (window.location.protocol === 'https:' || window.location.protocol === 'http:') {
+            const linkEl = document.getElementById('pwa-manifest');
+            if (linkEl && linkEl.href && linkEl.href.includes('base64,')) {
+              const b64 = linkEl.href.split('base64,')[1];
+              const bin = atob(b64);
+              const bytes = new Uint8Array(bin.length);
+              for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+              const parsed = JSON.parse(new TextDecoder().decode(bytes));
+              const pageUrl = window.location.origin + window.location.pathname;
+              const scopeUrl = window.location.origin + window.location.pathname.replace(/[^/]*$/, '');
+              parsed.id = pageUrl;
+              parsed.start_url = pageUrl;
+              parsed.scope = scopeUrl;
+              const blob = new Blob([JSON.stringify(parsed)], { type: 'application/manifest+json' });
+              linkEl.href = URL.createObjectURL(blob);
+            }
+            if ('serviceWorker' in navigator) {
+              navigator.serviceWorker.register('./sw.js').catch(() => {});
+            }
+          }
+        } catch (e) {}
+      }
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        if (currentTab === 'schedule') renderScheduleView();
+        else if (currentTab === 'data') renderDataView();
+      });
+
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        isStandalonePWA = true;
+        showToast('تم تثبيت تطبيق ايرن لاب على جهازك بنجاح! 🎉', 'success');
+        if (currentTab === 'schedule') renderScheduleView();
+        else if (currentTab === 'data') renderDataView();
+      });
+
+      async function triggerPWAInstall() {
+        if (deferredInstallPrompt) {
+          try {
+            deferredInstallPrompt.prompt();
+            const choice = await deferredInstallPrompt.userChoice;
+            if (choice && choice.outcome === 'accepted') {
+              deferredInstallPrompt = null;
+            }
+            return;
+          } catch (e) {}
+        }
+        openInstallGuideModal();
+      }
+
+      function downloadCompanionSW() {
+        const swCode = [
+          "const CACHE_NAME = 'ironlab-gym-v3-8';",
+          "self.addEventListener('install', (e) => { self.skipWaiting(); });",
+          "self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); });",
+          "self.addEventListener('fetch', (e) => {",
+          "  if (e.request.method !== 'GET') return;",
+          "  e.respondWith(fetch(e.request).catch(() => caches.match(e.request)));",
+          "});"
+        ].join('\n');
+        downloadFile('sw.js', swCode, 'application/javascript');
+        showToast('تم تحميل sw.js — ارفعه بجانب ملف HTML في GitHub لتفعيل زر التنزيل المباشر في Samsung Internet', 'success');
+      }
+
+      function openInstallGuideModal() {
+        openModal('تثبيت التطبيق على الجوال (PWA)', `
+          <div class="space-y-3.5 text-right">
+            <div class="app-subtle rounded-2xl border p-3.5">
+              <div class="text-xs font-black text-emerald-700 dark:text-emerald-400 mb-1.5 flex items-center gap-1.5">
+                <i data-lucide="smartphone" class="w-4 h-4"></i>
+                <span>متصفح Samsung Internet (أندرويد):</span>
+              </div>
+              <ol class="text-xs text-slate-700 dark:text-slate-200 space-y-1.5 leading-relaxed list-decimal pr-4">
+                <li>اضغط على زر القائمة <strong>(≡)</strong> أسفل المتصفح، أو أيقونة <strong>التنزيل (↓)</strong> في شريط العنوان إن ظهرت.</li>
+                <li>اختر <strong>إضافة الصفحة إلى (Add page to)</strong> ثم <strong>الشاشة الرئيسية (Home screen)</strong> أو <strong>تثبيت التطبيق</strong>.</li>
+                <li>لتفعيل أيقونة التنزيل المباشرة في شريط العنوان عند الرفع على <strong>GitHub Pages</strong>، ارفع ملف <strong>sw.js</strong> في نفس المجلد مع ملف الـ HTML.</li>
+              </ol>
+            </div>
+            <div class="app-subtle rounded-2xl border p-3.5">
+              <div class="text-xs font-black text-sky-700 dark:text-sky-400 mb-1.5 flex items-center gap-1.5">
+                <i data-lucide="globe" class="w-4 h-4"></i>
+                <span>Chrome (أندرويد) أو Safari (آيفون):</span>
+              </div>
+              <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+                في <strong>Chrome</strong>: القائمة (⋮) ← <strong>تثبيت التطبيق</strong>.<br/>
+                في <strong>Safari</strong>: زر المشاركة (⬆️) ← <strong>إضافة إلى الشاشة الرئيسية</strong>.
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1 flex-wrap">
+              <button type="button" id="btn-modal-dl-sw" class="px-3.5 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/35 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold inline-flex items-center gap-1.5 transition">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                <span>تحميل ملف sw.js لـ GitHub</span>
+              </button>
+              <button type="button" id="btn-close-install-guide" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200">حسناً</button>
+            </div>
+          </div>
+        `, { compact: true });
+        document.getElementById('btn-modal-dl-sw').addEventListener('click', downloadCompanionSW);
+        document.getElementById('btn-close-install-guide').addEventListener('click', closeModal);
       }
 
       function formatDateAr(isoStr) {
@@ -1560,19 +1709,19 @@
       function renderOnboardingView() {
         const container = document.getElementById('view-onboarding');
         container.innerHTML = `
-          <div class="max-w-3xl mx-auto">
-            <div class="text-center mb-6">
+          <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-4">
               <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold mb-3">
                 <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
                 <span>ابدأ من الصفر • إعداد جدولك الشخصي</span>
               </div>
-              <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mb-2">اختر النظام التدريبي المناسب لك</h2>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mb-1.5">اختر النظام التدريبي المناسب لك</h2>
               <p class="text-sm text-slate-500 dark:text-slate-400 max-w-xl mx-auto">حدّد أسلوب التمرين الذي تفضله ونوع الإحماء المفضل قبل الحديد، ويمكنك لاحقاً تعديل أي يوم أو تمرين بحرية كاملة.</p>
             </div>
 
             <!-- Step 1: Split Selection -->
-            <div class="mb-6">
-              <div class="flex items-center gap-2 mb-3">
+            <div class="mb-4">
+              <div class="flex items-center gap-2 mb-2.5">
                 <span class="w-6 h-6 rounded-full bg-emerald-500 text-white dark:text-slate-950 text-xs font-black flex items-center justify-center">1</span>
                 <h3 class="text-base font-extrabold text-slate-900 dark:text-white">نوع الجدول الأسبوعي (Training Split)</h3>
               </div>
@@ -1606,8 +1755,8 @@
             </div>
 
             <!-- Step 2: Preferred Warm-up Cardio -->
-            <div class="mb-7">
-              <div class="flex items-center gap-2 mb-3">
+            <div class="mb-5">
+              <div class="flex items-center gap-2 mb-2.5">
                 <span class="w-6 h-6 rounded-full bg-amber-500 text-white dark:text-slate-950 text-xs font-black flex items-center justify-center">2</span>
                 <h3 class="text-base font-extrabold text-slate-900 dark:text-white">جهاز الإحماء المفضل قبل الحديد (Warm-up)</h3>
               </div>
@@ -1741,8 +1890,8 @@
                     <i data-lucide="moon-star" class="w-5 h-5"></i>
                   </div>
                   <div class="min-w-0">
-                    <div class="text-sm font-bold text-indigo-700 dark:text-indigo-200 truncate">${escapeHtml(day.title)}</div>
-                    <div class="text-xs text-slate-500 dark:text-slate-400 truncate">${escapeHtml(day.subtitle || 'استشفاء عضلي وراحة')}</div>
+                    <div class="text-sm font-bold text-indigo-700 dark:text-indigo-200 leading-snug">${escapeHtml(day.title)}</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${escapeHtml(day.subtitle || 'استشفاء عضلي وراحة')}</div>
                   </div>
                 </div>
               ` : `
@@ -1773,6 +1922,21 @@
         }
 
         container.innerHTML = `
+          ${deferredInstallPrompt && !isStandalonePWA ? `
+            <div class="app-card rounded-2xl border border-emerald-500/40 p-3.5 mb-4 flex items-center justify-between gap-3 shadow-sm">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-9 h-9 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="download" class="w-4 h-4"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-xs font-black text-slate-900 dark:text-white truncate">ثبّت تطبيق ايرن لاب على جهازك</div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">وصول سريع من الشاشة الرئيسية وحفظ دائم</div>
+                </div>
+              </div>
+              <button type="button" id="btn-schedule-install-pwa" class="px-3.5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white text-xs font-black shrink-0 active:scale-95 transition">تثبيت</button>
+            </div>
+          ` : ''}
+
           <!-- Overview Banner -->
           <section class="app-card rounded-3xl border p-5 sm:p-6 mb-6 shadow-sm">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
@@ -1807,35 +1971,70 @@
               </button>
             </div>
 
-            <!-- Weekly Streak Calendar (7 Circles: سبت – جمعة) -->
+            <!-- Weekly Streak Calendar (7 Clean Rounded Square Tiles: سبت – جمعة) -->
             <div class="app-subtle border rounded-2xl p-3.5 sm:p-4 mb-4">
               <div class="flex items-center justify-between gap-2 mb-3 flex-wrap">
                 <div class="flex items-center gap-2">
-                  <span class="text-xs font-extrabold text-slate-700 dark:text-slate-200">تقويم سلسلة الإنجاز الأسبوعي</span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-600 dark:text-amber-300 text-xs font-black tabular-nums">🔥 ${computeStreakCount()} سلسلة</span>
+                  <span class="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-slate-100">سلسلة الإنجاز الأسبوعي</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-700 dark:text-amber-300 text-[11px] font-black inline-flex items-center gap-1">
+                    <span>🔥</span>
+                    <span lang="en" dir="ltr" class="en-num">${computeStreakCount()}</span>
+                    <span>سلسلة</span>
+                  </span>
                 </div>
-                <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 tabular-nums">${completedThisWeek} / ${workoutDays.length} أيام (${pct}%)</span>
+                <span class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 inline-flex items-center gap-1">
+                  <span lang="en" dir="ltr" class="en-num">${completedThisWeek}/${workoutDays.length}</span>
+                  <span>أيام</span>
+                  <span lang="en" dir="ltr" class="en-num">(${pct}%)</span>
+                </span>
               </div>
-              <div class="grid grid-cols-7 gap-1 sm:gap-2">
-                ${DAYS_ORDER.map(d => {
+              <div class="grid grid-cols-2 gap-2">
+                ${DAYS_ORDER.map((d, idx) => {
                   const dObj = state.schedule.find(x => x.dayId === d.id);
                   const isRest = dObj && dObj.type === 'rest';
                   const isToday = d.id === todayId;
                   const done = !isRest && isDayCompletedThisWeek(d.id);
+                  const isLastOdd = idx === DAYS_ORDER.length - 1;
+                  const statusLabel = done ? 'منجز' : isRest ? 'راحة' : isToday ? 'اليوم' : 'تمرين';
                   return `
-                    <button type="button" data-open-day="${d.id}" title="${d.ar}" class="flex items-center justify-center group">
-                      <div class="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full flex items-center justify-center border-2 transition-all ${
-                        done
-                          ? 'bg-emerald-500 border-emerald-400 text-white dark:text-slate-950 shadow-md shadow-emerald-500/25'
-                          : isToday
-                            ? 'bg-emerald-500/15 border-emerald-500 text-emerald-600 dark:text-emerald-400 ring-2 ring-emerald-500/25'
+                    <button type="button" data-open-day="${d.id}" title="${d.ar}" class="${isLastOdd ? 'col-span-2' : ''} rounded-2xl px-3.5 py-2.5 border flex items-center justify-between gap-2 transition-all active:scale-[0.98] ${
+                      done
+                        ? 'bg-emerald-500 border-emerald-500 text-white shadow-md shadow-emerald-500/20'
+                        : isToday
+                          ? 'app-card border-2 border-emerald-500 text-emerald-700 dark:text-emerald-300 shadow-sm'
+                          : isRest
+                            ? 'bg-indigo-500/10 border-indigo-500/25 text-indigo-700 dark:text-indigo-300'
+                            : 'app-card border-slate-200 dark:border-slate-700/80 text-slate-700 dark:text-slate-200 hover:border-emerald-500/50'
+                    }">
+                      <div class="flex items-center gap-2 min-w-0">
+                        <span class="w-7 h-7 rounded-xl flex items-center justify-center shrink-0 ${
+                          done
+                            ? 'bg-white/20 text-white'
+                            : isToday
+                              ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400'
+                              : isRest
+                                ? 'bg-indigo-500/15 text-indigo-500 dark:text-indigo-300'
+                                : 'bg-slate-100 dark:bg-slate-800 text-slate-400'
+                        }">
+                          ${done
+                            ? '<i data-lucide="check" class="w-4 h-4 stroke-[3]"></i>'
                             : isRest
-                              ? 'bg-indigo-500/10 border-indigo-500/30 text-indigo-500 dark:text-indigo-300'
-                              : 'app-card border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 group-hover:border-emerald-500/60'
-                      }">
-                        <span class="text-[10px] sm:text-[11px] font-black leading-none text-center">${d.short}</span>
-                        ${done ? '<span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-slate-900 dark:bg-white text-emerald-400 dark:text-emerald-600 flex items-center justify-center shadow"><i data-lucide="check" class="w-2.5 h-2.5 stroke-[3]"></i></span>' : isRest ? '<span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-indigo-500 text-white flex items-center justify-center shadow"><i data-lucide="moon" class="w-2.5 h-2.5"></i></span>' : ''}
+                              ? '<i data-lucide="moon" class="w-3.5 h-3.5"></i>'
+                              : isToday
+                                ? '<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>'
+                                : '<span class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>'}
+                        </span>
+                        <span class="text-xs sm:text-sm font-extrabold leading-none truncate">${d.ar}</span>
                       </div>
+                      <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full shrink-0 ${
+                        done
+                          ? 'bg-white/20 text-white'
+                          : isToday
+                            ? 'bg-emerald-500 text-white'
+                            : isRest
+                              ? 'bg-indigo-500/15 text-indigo-600 dark:text-indigo-300'
+                              : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
+                      }">${statusLabel}</span>
                     </button>
                   `;
                 }).join('')}
@@ -1863,7 +2062,7 @@
           <div class="flex items-center justify-between gap-2 mb-3.5 flex-wrap">
             <h3 class="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
               <i data-lucide="calendar-range" class="w-5 h-5 text-emerald-500"></i>
-              <span>الجدول الأسبوعي (السبت – الجمعة)</span>
+              <span>الجدول الأسبوعي (الأحد – السبت)</span>
             </h3>
             <button id="btn-change-split" class="px-3 py-1.5 rounded-xl app-card border hover:border-emerald-500/50 text-xs font-bold text-slate-600 dark:text-slate-300 flex items-center gap-1.5 transition">
               <i data-lucide="repeat" class="w-3.5 h-3.5 text-emerald-500"></i>
@@ -1890,6 +2089,9 @@
             openEditDayModal(btn.dataset.editDay);
           });
         });
+
+        const schedInstallBtn = document.getElementById('btn-schedule-install-pwa');
+        if (schedInstallBtn) schedInstallBtn.addEventListener('click', triggerPWAInstall);
 
         document.getElementById('btn-change-split').addEventListener('click', () => {
           pendingSplitId = state.selectedSplit || 'ppl';
@@ -1998,7 +2200,7 @@
                 <div>
                   <div class="flex items-center gap-2">
                     <h3 class="text-sm sm:text-base font-black text-slate-900 dark:text-white">أولاً: الإحماء والتسخين قبل الحديد (Warm-up)</h3>
-                    <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-800 dark:text-amber-300 tabular-nums">${warmupsDoneCount}/${dayObj.warmups.length}</span>
+                    <span lang="en" dir="ltr" class="en-num px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-800 dark:text-amber-300">${warmupsDoneCount}/${dayObj.warmups.length}</span>
                   </div>
                   <p class="text-[11px] text-slate-600 dark:text-slate-400">سخّن جسمك ومفاصلك قبل رفع الأوزان لرفع الأداء ومنع الإصابات</p>
                 </div>
@@ -2017,12 +2219,12 @@
               ` : dayObj.warmups.map(w => {
                 const done = !!dayDraft.warmupsDone[w.id];
                 return `
-                  <div class="flex items-center justify-between gap-2 p-2.5 sm:p-3 rounded-xl border transition ${
+                  <div class="flex items-center justify-between gap-2.5 p-3 rounded-xl border transition ${
                     done
                       ? 'bg-emerald-500/10 border-emerald-500/35'
                       : 'app-subtle'
                   }">
-                    <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="flex items-center gap-2.5 min-w-0 flex-1">
                       <button data-toggle-warmup="${w.id}" title="إتمام الإحماء" class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 transition active:scale-90 ${
                         done
                           ? 'bg-emerald-500 text-white dark:text-slate-950 shadow-sm'
@@ -2030,16 +2232,19 @@
                       }">
                         <i data-lucide="check" class="w-4 h-4"></i>
                       </button>
-                      <div class="min-w-0">
-                        <div class="text-xs sm:text-sm font-extrabold ${done ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'} truncate">${escapeHtml(w.name)}</div>
-                        <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">
-                          <span class="font-bold text-amber-600 dark:text-amber-400 tabular-nums">${w.durationMin} دقائق</span>${w.details ? ' • ' + escapeHtml(w.details) : ''}
+                      <button type="button" data-open-wu-details="${w.id}" title="اضغط لعرض طريقة الإحماء والتفاصيل" class="min-w-0 text-right group flex-1">
+                        <div class="flex items-center gap-1.5">
+                          <span class="text-xs sm:text-sm font-extrabold leading-snug ${done ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-300'} transition">${escapeHtml(w.name)}</span>
                         </div>
-                      </div>
+                        <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">
+                          <span lang="en" dir="ltr" class="font-bold text-amber-600 dark:text-amber-400 en-num">${toEnDigits(w.durationMin)}</span>
+                          <span class="font-bold text-amber-600 dark:text-amber-400">دقائق</span>${w.details ? ' • ' + escapeHtml(toEnDigits(w.details)) : ''}
+                        </div>
+                      </button>
                     </div>
 
                     <div class="flex items-center gap-1 shrink-0">
-                      <button data-start-wu-timer="${w.durationMin}" data-wu-name="${escapeHtml(w.name)}" title="تشغيل مؤقت الإحماء" class="px-2.5 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-700 dark:text-amber-300 text-[11px] font-bold flex items-center gap-1 transition">
+                      <button data-start-wu-timer="${w.durationMin}" data-wu-name="${escapeHtml(w.name)}" title="تشغيل مؤقت الإحماء" class="w-8 h-8 sm:w-auto sm:px-2.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-700 dark:text-amber-300 text-[11px] font-bold flex items-center justify-center gap-1 transition">
                         <i data-lucide="timer" class="w-3.5 h-3.5"></i>
                         <span class="hidden sm:inline">مؤقت</span>
                       </button>
@@ -2087,42 +2292,45 @@
                       : 'app-subtle'
                   }">
                     <div class="col-span-2 sm:col-span-1 text-center">
-                      <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg text-xs font-black tabular-nums ${
+                      <span lang="en" dir="ltr" class="en-num inline-flex items-center justify-center w-7 h-7 rounded-lg text-xs font-black ${
                         s.done ? 'bg-emerald-500 text-white dark:text-slate-950' : 'bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300'
                       }">${sIdx + 1}</span>
                     </div>
 
                     <div class="col-span-3 sm:col-span-3 text-center">
                       <div class="text-[10px] text-slate-400 leading-none mb-0.5">السابق</div>
-                      <div class="text-[11px] font-bold text-slate-500 dark:text-slate-400 tabular-nums truncate">${prevText}</div>
+                      <div lang="en" dir="ltr" class="en-num text-[11px] font-bold text-slate-500 dark:text-slate-400 truncate">${prevSet ? `${toEnDigits(prevSet.w)} × ${toEnDigits(prevSet.r)}` : '—'}</div>
                     </div>
 
                     <div class="col-span-3 sm:col-span-3">
                       <input
-                        type="number"
+                        type="text"
+                        lang="en"
+                        dir="ltr"
                         inputmode="decimal"
-                        step="0.5"
-                        min="0"
-                        placeholder="كجم"
-                        value="${s.w !== '' ? s.w : ''}"
+                        autocomplete="off"
+                        placeholder="0"
+                        value="${s.w !== '' ? toEnDigits(s.w) : ''}"
                         data-set-input="w"
                         data-ex-id="${ex.id}"
                         data-set-idx="${sIdx}"
-                        class="app-input w-full h-11 px-2 text-center rounded-xl border focus:border-emerald-500 focus:outline-none text-sm font-extrabold tabular-nums"
+                        class="app-input en-num w-full h-11 px-2 text-center rounded-xl border focus:border-emerald-500 focus:outline-none text-sm font-extrabold"
                       />
                     </div>
 
                     <div class="col-span-2 sm:col-span-3">
                       <input
-                        type="number"
+                        type="text"
+                        lang="en"
+                        dir="ltr"
                         inputmode="numeric"
-                        min="0"
-                        placeholder="تكرار"
-                        value="${s.r !== '' ? s.r : ''}"
+                        autocomplete="off"
+                        placeholder="0"
+                        value="${s.r !== '' ? toEnDigits(s.r) : ''}"
                         data-set-input="r"
                         data-ex-id="${ex.id}"
                         data-set-idx="${sIdx}"
-                        class="app-input w-full h-11 px-2 text-center rounded-xl border focus:border-emerald-500 focus:outline-none text-sm font-extrabold tabular-nums"
+                        class="app-input en-num w-full h-11 px-2 text-center rounded-xl border focus:border-emerald-500 focus:outline-none text-sm font-extrabold"
                       />
                     </div>
 
@@ -2145,79 +2353,84 @@
 
               return `
                 <article class="app-card rounded-2xl border overflow-hidden shadow-sm">
-                  <div class="p-4 border-b border-slate-200 dark:border-borderDark/80">
-                    <div class="flex items-start justify-between gap-3">
-                      <div class="flex items-start gap-3 min-w-0 flex-1">
-                        <!-- Clickable Animated Clip & Anatomical Thumbnail -->
-                        <button type="button" data-open-anatomy="${ex.id}" title="عرض تفاصيل التمرين ورابط اليوتيوب" class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border border-slate-700/60 bg-[#1B222C] shrink-0 group shadow-md active:scale-95 transition">
-                          <img src="${getMuscleImg(ex.muscle)}" alt="تشريح ${mm.label}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-                          <span class="absolute top-1 left-1 w-5 h-5 rounded-full bg-emerald-500/90 text-slate-950 flex items-center justify-center shadow">
-                            <i data-lucide="play" class="w-2.5 h-2.5 fill-current"></i>
-                          </span>
-                          <span class="absolute bottom-0 inset-x-0 bg-black/70 text-[9px] font-extrabold text-white py-0.5 text-center">تفاصيل</span>
-                        </button>
-                        <div class="min-w-0 flex-1">
-                        <div class="flex items-center gap-1.5 flex-wrap mb-1.5">
-                          <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold border ${mm.bg} ${mm.text} ${mm.border}">${mm.label}</span>
-                          ${(() => {
-                            const eqKey = inferEquipment(ex);
-                            const eq = EQUIPMENT_META[eqKey] || EQUIPMENT_META.machine;
-                            return `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold border inline-flex items-center gap-1 ${eq.cls}"><i data-lucide="${eq.icon}" class="w-3 h-3"></i>${eq.label}</span>`;
-                          })()}
-                          <span class="text-[11px] font-bold text-slate-500 dark:text-slate-400 tabular-nums">${ex.sets} جولات × ${escapeHtml(ex.repRange)} تكرار</span>
-                          ${prInfo.maxWeight > 0 ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 tabular-nums">PR: ${prInfo.maxWeight} كجم</span>` : ''}
-                        </div>
-                        <button type="button" data-open-anatomy="${ex.id}" class="text-right group inline-flex items-center gap-1.5 flex-wrap hover:opacity-85 transition">
-                          <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-500 dark:group-hover:text-emerald-400 leading-snug transition">${escapeHtml(ex.name)}</h3>
-                          <span class="px-1.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25 text-[10px] font-bold inline-flex items-center gap-0.5">
-                            <i data-lucide="play" class="w-2.5 h-2.5"></i>
-                            <span>تفاصيل</span>
-                          </span>
-                        </button>
-                        ${ex.machine ? `<p class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1 mt-0.5"><i data-lucide="cog" class="w-3.5 h-3.5 text-slate-400"></i><span>الجهاز: ${escapeHtml(ex.machine)}</span></p>` : ''}
-                        <div class="flex items-center gap-1.5 flex-wrap mt-2">
-                          <button data-swap-ex="${ex.id}" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 text-[11px] font-extrabold inline-flex items-center gap-1 transition active:scale-95">
-                            <i data-lucide="arrow-left-right" class="w-3 h-3"></i>
-                            <span>استبدال التمرين</span>
-                          </button>
-                          <button data-toggle-variants="${ex.id}" class="px-2.5 py-1 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/30 text-sky-700 dark:text-sky-300 text-[11px] font-extrabold inline-flex items-center gap-1 transition active:scale-95">
-                            <i data-lucide="repeat" class="w-3 h-3"></i>
-                            <span>تبديل الجهاز</span>
-                            <i data-lucide="${openVariantExId === ex.id ? 'chevron-up' : 'chevron-down'}" class="w-3 h-3"></i>
-                          </button>
-                          <a href="${getYouTubeSearchUrl(ex.name)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-red-500/15 hover:bg-red-500/25 border border-red-500/35 text-red-600 dark:text-red-400 text-[11px] font-extrabold inline-flex items-center gap-1 transition active:scale-95">
-                            <i data-lucide="youtube" class="w-3.5 h-3.5"></i>
-                            <span>بحث YouTube</span>
-                          </a>
-                          ${ex.videoUrl ? `
-                            <button data-watch-video="${ex.id}" class="px-2.5 py-1 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-600 dark:text-rose-300 text-[11px] font-extrabold inline-flex items-center gap-1 transition active:scale-95">
-                              <i data-lucide="play-circle" class="w-3.5 h-3.5"></i>
-                              <span>مقطعي</span>
-                            </button>
-                          ` : `
-                            <button data-add-video="${ex.id}" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-[11px] font-bold inline-flex items-center gap-1 transition">
-                              <i data-lucide="video" class="w-3 h-3"></i>
-                              <span>+ رابط</span>
-                            </button>
-                          `}
-                        </div>
-                      </div>
+                  <div class="p-3.5 sm:p-4 border-b border-slate-200 dark:border-borderDark/80">
+                    <!-- Row 1: Compact Badges & Reorder/Edit/Delete Controls -->
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                      <div class="flex items-center gap-1.5 flex-wrap min-w-0">
+                        <span class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold border ${mm.bg} ${mm.text} ${mm.border}">${mm.label}</span>
+                        ${(() => {
+                          const eqKey = inferEquipment(ex);
+                          const eq = EQUIPMENT_META[eqKey] || EQUIPMENT_META.machine;
+                          return `<span class="px-2 py-0.5 rounded-lg text-[11px] font-bold border inline-flex items-center gap-1 ${eq.cls}"><i data-lucide="${eq.icon}" class="w-3 h-3"></i>${eq.short}</span>`;
+                        })()}
+                        <span class="px-2 py-0.5 rounded-lg text-[11px] font-bold app-subtle border text-slate-600 dark:text-slate-300 inline-flex items-center gap-1">
+                          <span lang="en" dir="ltr" class="en-num">${toEnDigits(ex.sets)} × ${escapeHtml(toEnDigits(ex.repRange))}</span>
+                        </span>
                       </div>
 
                       <div class="flex items-center gap-1 shrink-0">
-                        <button data-move-ex="up" data-ex-idx="${exIdx}" title="تحريك لأعلى" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 dark:text-slate-400 flex items-center justify-center transition ${exIdx === 0 ? 'opacity-30 pointer-events-none' : ''}">
+                        <button data-move-ex="up" data-ex-idx="${exIdx}" title="تحريك لأعلى" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 dark:text-slate-400 flex items-center justify-center transition ${exIdx === 0 ? 'opacity-30 pointer-events-none' : ''}">
                           <i data-lucide="chevron-up" class="w-4 h-4"></i>
                         </button>
-                        <button data-move-ex="down" data-ex-idx="${exIdx}" title="تحريك لأسفل" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 dark:text-slate-400 flex items-center justify-center transition ${exIdx === dayObj.exercises.length - 1 ? 'opacity-30 pointer-events-none' : ''}">
+                        <button data-move-ex="down" data-ex-idx="${exIdx}" title="تحريك لأسفل" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 dark:text-slate-400 flex items-center justify-center transition ${exIdx === dayObj.exercises.length - 1 ? 'opacity-30 pointer-events-none' : ''}">
                           <i data-lucide="chevron-down" class="w-4 h-4"></i>
                         </button>
-                        <button data-edit-ex="${ex.id}" title="تعديل التمرين" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition">
+                        <button data-edit-ex="${ex.id}" title="تعديل التمرين" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition">
                           <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
                         </button>
-                        <button data-delete-ex="${ex.id}" title="حذف التمرين" class="w-8 h-8 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 text-rose-500 dark:text-rose-400 flex items-center justify-center transition">
+                        <button data-delete-ex="${ex.id}" title="حذف التمرين" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 text-rose-500 dark:text-rose-400 flex items-center justify-center transition">
                           <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
                         </button>
                       </div>
+                    </div>
+
+                    <!-- Row 2: Thumbnail + Full-Width Exercise Title & Machine -->
+                    <div class="flex items-center gap-3">
+                      <button type="button" data-open-anatomy="${ex.id}" title="عرض تفاصيل التمرين" class="relative w-16 h-16 sm:w-[72px] sm:h-[72px] rounded-2xl overflow-hidden border border-slate-700/60 bg-[#1B222C] shrink-0 group shadow-sm active:scale-95 transition">
+                        <img src="${getMuscleImg(ex.muscle)}" alt="تشريح ${mm.label}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                        <span class="absolute top-1 left-1 w-5 h-5 rounded-full bg-emerald-500/90 text-white flex items-center justify-center shadow">
+                          <i data-lucide="play" class="w-2.5 h-2.5 fill-current"></i>
+                        </span>
+                        <span class="absolute bottom-0 inset-x-0 bg-black/70 text-[9px] font-extrabold text-white py-0.5 text-center">تفاصيل</span>
+                      </button>
+
+                      <div class="min-w-0 flex-1">
+                        <button type="button" data-open-anatomy="${ex.id}" class="text-right group block w-full hover:opacity-90 transition">
+                          <h3 class="text-[15px] sm:text-lg font-black text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 leading-snug transition">${escapeHtml(toEnDigits(ex.name))}</h3>
+                        </button>
+                        <div class="flex items-center gap-2 flex-wrap mt-1">
+                          ${ex.machine ? `<span class="text-xs text-slate-500 dark:text-slate-400 inline-flex items-center gap-1"><i data-lucide="cog" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i><span>${escapeHtml(toEnDigits(ex.machine))}</span></span>` : ''}
+                          ${prInfo.maxWeight > 0 ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 inline-flex items-center gap-1"><span>PR:</span><span lang="en" dir="ltr" class="en-num">${toEnDigits(prInfo.maxWeight)}</span><span>كجم</span></span>` : ''}
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Row 3: Clean Uniform Quick Action Bar (2x2 on Mobile, 4-col on Desktop) -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 mt-3">
+                      <button data-swap-ex="${ex.id}" class="h-9 px-2.5 rounded-xl bg-emerald-500/12 hover:bg-emerald-500/20 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 text-[11px] font-extrabold flex items-center justify-center gap-1.5 transition active:scale-95">
+                        <i data-lucide="arrow-left-right" class="w-3.5 h-3.5 shrink-0"></i>
+                        <span class="truncate">استبدال التمرين</span>
+                      </button>
+                      <button data-toggle-variants="${ex.id}" class="h-9 px-2.5 rounded-xl bg-sky-500/12 hover:bg-sky-500/20 border border-sky-500/30 text-sky-700 dark:text-sky-300 text-[11px] font-extrabold flex items-center justify-center gap-1 transition active:scale-95">
+                        <i data-lucide="repeat" class="w-3.5 h-3.5 shrink-0"></i>
+                        <span class="truncate">تبديل الجهاز</span>
+                        <i data-lucide="${openVariantExId === ex.id ? 'chevron-up' : 'chevron-down'}" class="w-3 h-3 shrink-0"></i>
+                      </button>
+                      <a href="${getYouTubeSearchUrl(ex.name)}" target="_blank" rel="noopener noreferrer" class="h-9 px-2.5 rounded-xl bg-red-500/12 hover:bg-red-500/20 border border-red-500/30 text-red-600 dark:text-red-400 text-[11px] font-extrabold flex items-center justify-center gap-1.5 transition active:scale-95">
+                        <i data-lucide="youtube" class="w-3.5 h-3.5 shrink-0"></i>
+                        <span class="truncate">شرح YouTube</span>
+                      </a>
+                      ${ex.videoUrl ? `
+                        <button data-watch-video="${ex.id}" class="h-9 px-2.5 rounded-xl bg-rose-500/12 hover:bg-rose-500/20 border border-rose-500/30 text-rose-600 dark:text-rose-300 text-[11px] font-extrabold flex items-center justify-center gap-1.5 transition active:scale-95">
+                          <i data-lucide="play-circle" class="w-3.5 h-3.5 shrink-0"></i>
+                          <span class="truncate">مقطعي المحفوظ</span>
+                        </button>
+                      ` : `
+                        <button data-add-video="${ex.id}" class="h-9 px-2.5 rounded-xl app-subtle hover:border-slate-400 dark:hover:border-slate-600 border text-slate-600 dark:text-slate-300 text-[11px] font-bold flex items-center justify-center gap-1.5 transition active:scale-95">
+                          <i data-lucide="video" class="w-3.5 h-3.5 shrink-0"></i>
+                          <span class="truncate">+ رابط مقطع</span>
+                        </button>
+                      `}
                     </div>
 
                     ${openVariantExId === ex.id ? (() => {
@@ -2287,7 +2500,7 @@
                         ` : ''}
                       </div>
                       <div class="text-xs font-bold text-slate-500 dark:text-slate-400 tabular-nums">
-                        المنجز: <span class="text-emerald-600 dark:text-emerald-400">${exDoneCount}/${sets.length}</span> • الحجم: <span class="text-slate-900 dark:text-white">${Math.round(exVol).toLocaleString('en-US')}</span> كجم
+                        المنجز: <span lang="en" dir="ltr" class="en-num text-emerald-600 dark:text-emerald-400">${exDoneCount}/${sets.length}</span> • الحجم: <span lang="en" dir="ltr" class="en-num text-slate-900 dark:text-white">${Math.round(exVol).toLocaleString('en-US')}</span> كجم
                       </div>
                     </div>
                   </div>
@@ -2324,7 +2537,7 @@
             <div class="grid grid-cols-3 gap-2.5 app-subtle border rounded-2xl p-3">
               <div class="text-center">
                 <div class="text-[11px] text-slate-500 dark:text-slate-400">الجولات المنجزة</div>
-                <div class="text-lg font-black text-emerald-600 dark:text-emerald-400 tabular-nums">${liveDoneSets} / ${liveTotalSets}</div>
+                <div lang="en" dir="ltr" class="text-lg font-black text-emerald-600 dark:text-emerald-400 en-num">${liveDoneSets} / ${liveTotalSets}</div>
               </div>
               <div class="text-center border-x border-slate-200 dark:border-borderDark/80">
                 <div class="text-[11px] text-slate-500 dark:text-slate-400">الحجم التدريبي (Volume)</div>
@@ -2373,6 +2586,13 @@
         const btnAddWu = document.getElementById('btn-add-warmup');
         if (btnAddWu) btnAddWu.addEventListener('click', () => openWarmupModal(dayObj.dayId));
 
+        container.querySelectorAll('[data-open-wu-details]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const wObj = (dayObj.warmups || []).find(x => x.id === btn.dataset.openWuDetails);
+            if (wObj) openWarmupDetailsModal(dayObj.dayId, wObj);
+          });
+        });
+
         container.querySelectorAll('[data-toggle-warmup]').forEach(btn => {
           btn.addEventListener('click', () => {
             const wId = btn.dataset.toggleWarmup;
@@ -2419,9 +2639,11 @@
             const field = inp.dataset.setInput;
             const exId = inp.dataset.exId;
             const sIdx = Number(inp.dataset.setIdx);
-            const val = inp.value === '' ? '' : Number(inp.value);
+            const cleaned = sanitizeNumericStr(inp.value, field === 'w');
+            if (inp.value !== cleaned) inp.value = cleaned;
+            const val = cleaned === '' ? '' : Number(cleaned);
             if (state.drafts[dayObj.dayId] && state.drafts[dayObj.dayId][exId]) {
-              state.drafts[dayObj.dayId][exId].sets[sIdx][field] = val;
+              state.drafts[dayObj.dayId][exId].sets[sIdx][field] = Number.isNaN(val) ? '' : val;
               saveState();
             }
           });
@@ -2847,7 +3069,7 @@
               </div>
 
               <form id="form-body-weight" class="flex items-center gap-2 flex-wrap">
-                <input id="bw-weight-input" type="number" step="0.1" min="20" max="350" dir="ltr" required placeholder="الوزن (كجم) مثلاً 75.5" class="app-input flex-1 min-w-[140px] h-10 px-3 rounded-xl border focus:border-emerald-500 text-xs font-bold tabular-nums outline-none text-left" />
+                <input id="bw-weight-input" lang="en" type="number" step="0.1" min="20" max="350" dir="ltr" required placeholder="الوزن (كجم) مثلاً 75.5" class="app-input flex-1 min-w-[140px] h-10 px-3 rounded-xl border focus:border-emerald-500 text-xs font-bold tabular-nums outline-none text-left" />
                 <input id="bw-date-input" type="date" dir="ltr" value="${new Date().toISOString().slice(0, 10)}" class="app-input h-10 px-2.5 rounded-xl border focus:border-emerald-500 text-xs font-bold tabular-nums outline-none" />
                 <button type="submit" class="px-4 h-10 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white text-xs font-black inline-flex items-center gap-1.5 active:scale-95 transition">
                   <i data-lucide="plus" class="w-3.5 h-3.5"></i>
@@ -3210,6 +3432,31 @@
             </button>
           </div>
 
+          <!-- Install App (PWA / Samsung Internet / GitHub Pages) Card -->
+          <section class="app-card rounded-3xl border border-sky-500/40 p-5 mb-5">
+            <div class="flex items-start justify-between gap-3 flex-wrap mb-3">
+              <div class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="smartphone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h2 class="text-base font-black text-slate-900 dark:text-white">تثبيت التطبيق على الجوال (Samsung Internet / Chrome)</h2>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">ثبّت التطبيق كبرنامج مستقل على الشاشة الرئيسية عند فتحه من رابط GitHub</p>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <button type="button" id="btn-settings-install-pwa" class="p-3 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-white font-black text-xs flex items-center justify-center gap-2 shadow-md shadow-emerald-500/20 active:scale-95 transition">
+                <i data-lucide="download" class="w-4 h-4"></i>
+                <span>${deferredInstallPrompt ? 'تثبيت التطبيق الآن (مباشر)' : 'تثبيت / خطوات إضافة للشاشة الرئيسية'}</span>
+              </button>
+              <button type="button" id="btn-settings-dl-sw" class="p-3 rounded-2xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/35 text-sky-700 dark:text-sky-300 font-extrabold text-xs flex items-center justify-center gap-2 active:scale-95 transition">
+                <i data-lucide="file-code-2" class="w-4 h-4"></i>
+                <span>تحميل ملف sw.js لـ GitHub Pages</span>
+              </button>
+            </div>
+          </section>
+
           <!-- Permanent Device Storage Status Card -->
           <section class="app-card rounded-3xl border border-emerald-500/40 p-5 mb-5">
             <div class="flex items-start justify-between gap-3 flex-wrap mb-3">
@@ -3234,7 +3481,7 @@
               </div>
               <div class="app-subtle rounded-xl border p-2.5">
                 <div class="text-[10px] text-slate-400 mb-0.5">آخر حفظ تلقائي</div>
-                <div id="last-save-time" class="font-extrabold text-slate-900 dark:text-white tabular-nums">${lastSavedAt ? lastSavedAt.toLocaleTimeString('ar-SA', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) : 'نشط تلقائياً'}</div>
+                <div id="last-save-time" class="font-extrabold text-slate-900 dark:text-white tabular-nums">${lastSavedAt ? toEnDigits(lastSavedAt.toLocaleTimeString('ar-SA-u-nu-latn', { hour: '2-digit', minute: '2-digit', second: '2-digit' })) : 'نشط تلقائياً'}</div>
               </div>
               <div class="app-subtle rounded-xl border p-2.5 col-span-2 sm:col-span-1">
                 <div class="text-[10px] text-slate-400 mb-0.5">حجم البيانات المحفوظة</div>
@@ -3352,12 +3599,18 @@
           backSettingsBtn.addEventListener('click', () => switchTab('schedule'));
         }
 
+        const settingsInstallBtn = document.getElementById('btn-settings-install-pwa');
+        if (settingsInstallBtn) settingsInstallBtn.addEventListener('click', triggerPWAInstall);
+
+        const settingsSwBtn = document.getElementById('btn-settings-dl-sw');
+        if (settingsSwBtn) settingsSwBtn.addEventListener('click', downloadCompanionSW);
+
         const forceSaveBtn = document.getElementById('btn-force-save-now');
         if (forceSaveBtn) {
           forceSaveBtn.addEventListener('click', () => {
             saveState();
             const tEl = document.getElementById('last-save-time');
-            if (tEl && lastSavedAt) tEl.textContent = lastSavedAt.toLocaleTimeString('ar-SA', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            if (tEl && lastSavedAt) tEl.textContent = toEnDigits(lastSavedAt.toLocaleTimeString('ar-SA-u-nu-latn', { hour: '2-digit', minute: '2-digit', second: '2-digit' }));
             showToast('تم حفظ جميع بياناتك على ذاكرة الجهاز بنجاح ✓', 'success');
           });
         }
@@ -3538,10 +3791,20 @@
       // MODALS (Warm-up / Edit Day / Add-Edit Exercise / Confirm)
       // =========================================================
       const modalOverlay = document.getElementById('modal-overlay');
+      const modalCard = document.getElementById('modal-card');
       const modalTitle = document.getElementById('modal-title');
       const modalBody = document.getElementById('modal-body');
 
-      function openModal(title, htmlContent) {
+      function openModal(title, htmlContent, opts = {}) {
+        const isCompact = !!(opts && opts.compact);
+        modalOverlay.className = isCompact
+          ? 'fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4'
+          : 'fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4';
+        if (modalCard) {
+          modalCard.className = isCompact
+            ? 'w-full max-w-sm app-card border rounded-3xl max-h-[85dvh] flex flex-col overflow-hidden shadow-2xl animate-slide-up'
+            : 'w-full sm:max-w-lg app-card border rounded-t-3xl sm:rounded-2xl max-h-[90dvh] flex flex-col overflow-hidden shadow-2xl animate-slide-up';
+        }
         modalTitle.textContent = title;
         modalBody.innerHTML = htmlContent;
         modalOverlay.classList.remove('hidden');
@@ -3551,6 +3814,141 @@
       function closeModal() {
         modalOverlay.classList.add('hidden');
         modalBody.innerHTML = '';
+      }
+
+      function getWarmupGuide(wuObj) {
+        const txt = ((wuObj.name || '') + ' ' + (wuObj.details || '')).toLowerCase();
+        if (txt.includes('الكتف') || txt.includes('الكفة') || txt.includes('أكتاف')) {
+          return {
+            icon: 'flame',
+            goal: 'تليين مفصل الكتف وتنشيط عضلات الكفة المدورة قبل تمارين الدفع والسحب لتجنب الإصابات.',
+            steps: [
+              'تدوير الذراعين للأمام 15 مرة ثم للخلف 15 مرة ببطء وتحكم.',
+              'سحب مطاط مقاومة خفيف أمام الصدر (Band Pull-Aparts) جولتين × 15 تكراراً.',
+              'تدوير خارجي للكتف بالمطاط أو بدون وزن 12 تكراراً لكل ذراع.'
+            ]
+          };
+        }
+        if (txt.includes('الحوض') || txt.includes('الركبتين') || txt.includes('ساقين') || txt.includes('سكوات')) {
+          return {
+            icon: 'flame',
+            goal: 'فتح مفصل الحوض وتجهيز الركبتين والكاحل للمدى الحركي العميق في تمارين الأرجل.',
+            steps: [
+              'مرجحة الساق للأمام والخلف 12 مرة لكل رجل مع التمسك بجدار.',
+              'مرجحة جانبية للساق 12 مرة لكل رجل لمرونة الحوض.',
+              '15 تكرار سكوات بوزن الجسم بنزول بطيء وثبات ثانيتين بالأسفل.'
+            ]
+          };
+        }
+        if (txt.includes('بوزن خفيف') || txt.includes('feeder') || txt.includes('50%')) {
+          return {
+            icon: 'dumbbell',
+            goal: 'تهيئة الجهاز العصبي وضخ الدم للعضلة المستهدفة قبل الدخول في الأوزان الثقيلة.',
+            steps: [
+              'الجولة الأولى: 40–50% من وزن التمرين الأول × 12 تكراراً بإيقاع بطيء.',
+              'راحة 45 ثانية، ثم الجولة الثانية: 65% من الوزن × 6–8 تكرارات بدون إجهاد.',
+              'ركّز في هذه الجولات على استشعار العضلة وضبط مسار الحركة.'
+            ]
+          };
+        }
+        if (txt.includes('السير') || txt.includes('treadmill')) {
+          return {
+            icon: 'footprints',
+            goal: 'رفع حرارة الجسم وتنشيط الدورة الدموية تدريجياً قبل تمرين الحديد.',
+            steps: [
+              'ابدأ بمشي مريح أول دقيقتين بسرعة 4.5 كم/س.',
+              'ارفع السرعة إلى 5.5–6 كم/س مع ميلان 4–6% لبقية المدة.',
+              'حافظ على استقامة الظهر وتجنب الاتكاء على مقابض السير.'
+            ]
+          };
+        }
+        if (txt.includes('دراجة') || txt.includes('bike')) {
+          return {
+            icon: 'bike',
+            goal: 'تسخين مفاصل الركبة والفخذ بلطف ورفع نبض القلب بدون ضغط على المفاصل.',
+            steps: [
+              'اضبط ارتفاع المقعد بحيث يكون هناك انثناء طفيف بالركبة عند أسفل الدواسة.',
+              'ابدأ بمقاومة خفيفة أول دقيقتين ثم متوسطة لبقية المدة.'
+            ]
+          };
+        }
+        if (txt.includes('أوربتراك') || txt.includes('elliptical')) {
+          return {
+            icon: 'activity',
+            goal: 'تسخين شامل ومتزامن للجزء العلوي والسفلي معاً.',
+            steps: [
+              'حرك اليدين والساقين بتناغم ثابت وبمقاومة خفيفة إلى متوسطة.',
+              'حافظ على تنفس منتظم طوال مدة التسخين.'
+            ]
+          };
+        }
+        return {
+          icon: 'flame',
+          goal: 'تهيئة الجسم والمفاصل ورفع حرارة العضلات قبل التمرين الأساسي.',
+          steps: [
+            wuObj.details || 'نفّذ الإحماء بإيقاع منتظم ومتحكم به دون إجهاد.',
+            'تنفس بانتظام واشرب رشفة ماء قبل الانتقال لأول تمرين حديد.'
+          ]
+        };
+      }
+
+      function openWarmupDetailsModal(dayId, wuObj) {
+        const dayObj = state.schedule.find(d => d.dayId === dayId);
+        const dayDraft = dayObj ? ensureDayDraft(dayObj) : null;
+        const isDone = !!(dayDraft && dayDraft.warmupsDone && dayDraft.warmupsDone[wuObj.id]);
+        const guide = getWarmupGuide(wuObj);
+
+        openModal('تفاصيل الإحماء', `
+          <div class="space-y-3.5 text-center sm:text-right">
+            <div class="flex flex-col items-center text-center pb-2 border-b border-slate-200 dark:border-borderDark/70">
+              <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/35 text-amber-500 flex items-center justify-center mb-2">
+                <i data-lucide="${guide.icon}" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-sm font-black text-slate-900 dark:text-white leading-snug">${escapeHtml(wuObj.name)}</h4>
+              <span class="mt-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 text-[11px] font-bold tabular-nums">المدة المقترحة: ${wuObj.durationMin} دقائق</span>
+            </div>
+
+            <div class="app-subtle rounded-2xl border p-3 text-right">
+              <div class="text-[11px] font-black text-amber-600 dark:text-amber-400 mb-1">الهدف من الإحماء:</div>
+              <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${escapeHtml(guide.goal)}</p>
+            </div>
+
+            <div class="app-subtle rounded-2xl border p-3 text-right space-y-1.5">
+              <div class="text-[11px] font-black text-emerald-600 dark:text-emerald-400">طريقة الأداء خطوة بخطوة:</div>
+              ${guide.steps.map((st, idx) => `
+                <div class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed flex items-start gap-1.5">
+                  <span class="font-black text-emerald-500 tabular-nums shrink-0">${idx + 1}.</span>
+                  <span>${escapeHtml(st)}</span>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" id="btn-wu-pop-timer" class="py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-white text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition">
+                <i data-lucide="timer" class="w-4 h-4"></i>
+                <span>تشغيل المؤقت</span>
+              </button>
+              <button type="button" id="btn-wu-pop-done" class="py-2.5 px-3 rounded-xl ${isDone ? 'bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200' : 'bg-emerald-500 hover:bg-emerald-400 text-white'} text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition">
+                <i data-lucide="check" class="w-4 h-4"></i>
+                <span>${isDone ? 'إلغاء الإنجاز' : 'تم الإنجاز'}</span>
+              </button>
+            </div>
+          </div>
+        `, { compact: true });
+
+        document.getElementById('btn-wu-pop-timer').addEventListener('click', () => {
+          closeModal();
+          startRestTimer((Math.max(1, Number(wuObj.durationMin) || 5)) * 60, `مؤقت الإحماء: ${wuObj.name}`);
+        });
+
+        document.getElementById('btn-wu-pop-done').addEventListener('click', () => {
+          if (dayDraft) {
+            dayDraft.warmupsDone[wuObj.id] = !dayDraft.warmupsDone[wuObj.id];
+            saveState();
+            closeModal();
+            renderWorkoutView();
+          }
+        });
       }
 
       document.getElementById('modal-close').addEventListener('click', closeModal);
@@ -3597,7 +3995,7 @@
             <div class="grid grid-cols-3 gap-2">
               <div>
                 <label class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">المدة (دقائق)</label>
-                <input id="wu-min-input" type="number" min="1" max="60" value="5" required class="app-input w-full h-11 px-3 rounded-xl border focus:border-amber-500 text-sm font-bold tabular-nums outline-none" />
+                <input id="wu-min-input" lang="en" dir="ltr" type="number" min="1" max="60" value="5" required class="app-input w-full h-11 px-3 rounded-xl border focus:border-amber-500 text-sm font-bold tabular-nums outline-none" />
               </div>
               <div class="col-span-2">
                 <label class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">التفاصيل / السرعة (اختياري)</label>
@@ -3787,11 +4185,11 @@
             <div class="grid grid-cols-2 gap-3">
               <div>
                 <label class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">عدد الجولات (Sets)</label>
-                <input id="ex-sets" type="number" min="1" max="15" required value="${existing ? existing.sets : 3}" class="app-input w-full h-11 px-3.5 rounded-xl border focus:border-emerald-500 text-sm font-bold tabular-nums outline-none" />
+                <input id="ex-sets" lang="en" dir="ltr" type="number" min="1" max="15" required value="${existing ? existing.sets : 3}" class="app-input w-full h-11 px-3.5 rounded-xl border focus:border-emerald-500 text-sm font-bold tabular-nums outline-none" />
               </div>
               <div>
                 <label class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">نطاق التكرارات (Reps)</label>
-                <input id="ex-reps" type="text" required value="${escapeHtml(existing ? existing.repRange : '8-12')}" placeholder="8-12" class="app-input w-full h-11 px-3.5 rounded-xl border focus:border-emerald-500 text-sm font-bold tabular-nums outline-none" />
+                <input id="ex-reps" lang="en" dir="ltr" type="text" required value="${escapeHtml(existing ? existing.repRange : '8-12')}" placeholder="8-12" class="app-input w-full h-11 px-3.5 rounded-xl border focus:border-emerald-500 text-sm font-bold tabular-nums outline-none" />
               </div>
             </div>
 
@@ -4492,6 +4890,7 @@
         } catch (e) {
           document.getElementById('header-date-label').textContent = 'متتبع التمارين الذكي';
         }
+        setupInstallablePWA();
         requestPersistentStorage();
         restoreFromIDBIfNeeded();
         applyTheme();
