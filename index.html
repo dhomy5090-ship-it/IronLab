@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>ايرن لاب • Gym Tracker V3.8</title>
+  <title>ايرن لاب • Gym Tracker V3.9</title>
   <meta name="description" content="تطبيق ويب متكامل لإدارة التمارين الرياضية والإحماء وتتبع التطور في النادي" />
-  <meta name="theme-color" id="meta-theme-color" content="#090B10" />
+  <meta name="theme-color" id="meta-theme-color" content="#3E5A3F" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="ايرن لاب" />
-  <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFqUlEQVR4nO3dO28cVRiH8VlrvwrCKZCA2CgECYQwBRIScUsRQui4lSG+xDEhMYguJKSMEF8gFEg0tCBEQEKi4dsMxWbFYme9s55zmXef5yeNoiSz6zPnzP+8sycn9ujVd19rGwlq3Lbe/+Jaq90AqSYDIDQDIDQDILSxn4FFZgUQmgEQmgEQmgEQmgEQmlshhGYFEJoBEJoBEJoBEJoBEJp7gYRmBRCaARCaARCaARDauGn8FCwuV4GE5iOQ0AyA0AyA0AyA0AyA0FwFEpoVQGgGQGgGQGhuhRCaFUBorgIJzQogNAMgNAMgNAMgNAMgNFeBhGYFEJoBqOzuzo3aTUBzK8QgOAa1WAEqurtz8L9fVZ4BENpoc/ui9beCb3ZPzvqfHt2q0BI2K4DQDEAFT5v9T/tz5WMAhGYACls0y1sFyjIAQhttXHIVqJR7e91n90/uuCJUghVAaCtVAR4/+mXu321uv1KwJSctM/tP1a4CQ+7PVFZiL9DjR792OGcymJvbF3M3J6E6Y7O6/XlS+EegLoPV5/wU7u3dLPq6PiL0Z0qhA3DWzo8+aLkQ+3N0/p2XQz4D/fFD/07fuJS/fN/f7z+Lf3z78wQtOV2U/kwtZAVIMVgp3yc6cn+GDEAUKWb/lO+jk8IFIPUsE3HWSonen+ECEEXqWdsqkIcBENpa2zZNpCOH1G3MNVvf37+J7M+chxVAaGuTf26PdOSQrn3f3sgz+09N3p/Tn7mPcaYewProi8PaTdASfAQSmgEQWrXvDv3g4HDhOR/eWnxOCrX6YFU9rT+HNN6zin8G6NIRx8+t0TFKY+jjXfQRaJnOSPE61RVhvIsFoO9FGYJYoox3kQCkuhhDEEOk8XYVSGjZ9wJFmLVr70epeQzdg4PDrNe/Et8Voj/7YNjyjY+PQEIzAEIzAEIzAELzJ8U3MVZDyHKOjxVAaP6HmDn++vG32k1I7vm3L9RuwuAYgGNW8cafml6bQfiPj0AzVvnmn0W5zi4MwBO0m4J2vfOMW5dAsDdDlOvOeY9aAYRmAIRmAIRmAIRmAITmXiANnnuBpEwMgNAMgNAMgNAMgNDcC6TBcy9QZs+99VLtJlRBve5ZBuAJ2s1Au955DMAMyk1Buc4u/C+Rx0xvjr9/+r1yS9Lzxj/JAMzhzcLgXqDG7ws0dO4FkjIxAEIzAEIzAELzJ8Q0TWMfDF2+8XEVqHEVaOhCrwJ9sLef+0toheW+f/wMILQiAUiVYqtJDJHGu1gF6Hsx3vyxRBnvoo9AZ70ob/6YIox38VWgq7uTi3t4dLvzubm5CpTWbH8OcbxnVdsNWuNiVc9Qx9tVIKEZAKG5FaJpmpR98PDoTrL3mufq7l72r9FPnHvKCpBY7ptz+Dd/LO4FamKtAkVoa4Q2TlkBMnh/J88snet9yQyA0AxAJqlna2f/PMIF4NybG4N+v2jo/RkuAJGkmrWd/fNZa9vJp/ZIx/pWmllmfWsje1tTsD/zHWErQN9BSzXoi1y53m/27vv6rqL0Z2phA9A0Z+/0qIOVG7E/15qmbSIf61vnl7rgyfll23jl+u5SbZyavM7+zHmsxDfHnQ7aPz//ufAcLUbqz9Gzb7zY1m4ExXdfHXU+96xVQ8txL9BAOS5lhP4QHM17n3Wb1buep/4MgNAMQGGLZndn/7IMgNAMQAXzZnln//JcBRoQx6I8K0All6/tnvp7lWEAhDZ65vUXLLwVff/1l83lazu1m4FlBRCaFUBorgIJzUcgoRkAoRkAoRkAoRkAobkKJDQrgND8CTFCswIIzQAIzQAIzVUgoVkBhGYAhGYAhGYAhGYAhOYqkNDcCiE0H4GEZgCEZgCEZgCE5iqQ0KwAQjMAQjMAQjMAQjMAQhu3LgMJzAogNAMgNAMgNAMgNAMgNPcCCc0KIDQDIDQDIDQDIDQDILR/AW1Mdr87FfJyAAAAAElFTkSuQmCC" />
-  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFqUlEQVR4nO3dO28cVRiH8VlrvwrCKZCA2CgECYQwBRIScUsRQui4lSG+xDEhMYguJKSMEF8gFEg0tCBEQEKi4dsMxWbFYme9s55zmXef5yeNoiSz6zPnzP+8sycn9ujVd19rGwlq3Lbe/+Jaq90AqSYDIDQDIDQDILSxn4FFZgUQmgEQmgEQmgEQmgEQmlshhGYFEJoBEJoBEJoBEJoBEJp7gYRmBRCaARCaARCaARDauGn8FCwuV4GE5iOQ0AyA0AyA0AyA0AyA0FwFEpoVQGgGQGgGQGhuhRCaFUBorgIJzQogNAMgNAMgNAMgNAMgNFeBhGYFEJoBqOzuzo3aTUBzK8QgOAa1WAEqurtz8L9fVZ4BENpoc/ui9beCb3ZPzvqfHt2q0BI2K4DQDEAFT5v9T/tz5WMAhGYACls0y1sFyjIAQhttXHIVqJR7e91n90/uuCJUghVAaCtVAR4/+mXu321uv1KwJSctM/tP1a4CQ+7PVFZiL9DjR792OGcymJvbF3M3J6E6Y7O6/XlS+EegLoPV5/wU7u3dLPq6PiL0Z0qhA3DWzo8+aLkQ+3N0/p2XQz4D/fFD/07fuJS/fN/f7z+Lf3z78wQtOV2U/kwtZAVIMVgp3yc6cn+GDEAUKWb/lO+jk8IFIPUsE3HWSonen+ECEEXqWdsqkIcBENpa2zZNpCOH1G3MNVvf37+J7M+chxVAaGuTf26PdOSQrn3f3sgz+09N3p/Tn7mPcaYewProi8PaTdASfAQSmgEQWrXvDv3g4HDhOR/eWnxOCrX6YFU9rT+HNN6zin8G6NIRx8+t0TFKY+jjXfQRaJnOSPE61RVhvIsFoO9FGYJYoox3kQCkuhhDEEOk8XYVSGjZ9wJFmLVr70epeQzdg4PDrNe/Et8Voj/7YNjyjY+PQEIzAEIzAEIzAELzJ8U3MVZDyHKOjxVAaP6HmDn++vG32k1I7vm3L9RuwuAYgGNW8cafml6bQfiPj0AzVvnmn0W5zi4MwBO0m4J2vfOMW5dAsDdDlOvOeY9aAYRmAIRmAIRmAIRmAITmXiANnnuBpEwMgNAMgNAMgNAMgNDcC6TBcy9QZs+99VLtJlRBve5ZBuAJ2s1Au955DMAMyk1Buc4u/C+Rx0xvjr9/+r1yS9Lzxj/JAMzhzcLgXqDG7ws0dO4FkjIxAEIzAEIzAELzJ8Q0TWMfDF2+8XEVqHEVaOhCrwJ9sLef+0toheW+f/wMILQiAUiVYqtJDJHGu1gF6Hsx3vyxRBnvoo9AZ70ob/6YIox38VWgq7uTi3t4dLvzubm5CpTWbH8OcbxnVdsNWuNiVc9Qx9tVIKEZAKG5FaJpmpR98PDoTrL3mufq7l72r9FPnHvKCpBY7ptz+Dd/LO4FamKtAkVoa4Q2TlkBMnh/J88snet9yQyA0AxAJqlna2f/PMIF4NybG4N+v2jo/RkuAJGkmrWd/fNZa9vJp/ZIx/pWmllmfWsje1tTsD/zHWErQN9BSzXoi1y53m/27vv6rqL0Z2phA9A0Z+/0qIOVG7E/15qmbSIf61vnl7rgyfll23jl+u5SbZyavM7+zHmsxDfHnQ7aPz//ufAcLUbqz9Gzb7zY1m4ExXdfHXU+96xVQ8txL9BAOS5lhP4QHM17n3Wb1buep/4MgNAMQGGLZndn/7IMgNAMQAXzZnln//JcBRoQx6I8K0All6/tnvp7lWEAhDZ65vUXLLwVff/1l83lazu1m4FlBRCaFUBorgIJzUcgoRkAoRkAoRkAoRkAobkKJDQrgND8CTFCswIIzQAIzQAIzVUgoVkBhGYAhGYAhGYAhGYAhOYqkNDcCiE0H4GEZgCEZgCEZgCE5iqQ0KwAQjMAQjMAQjMAQjMAQhu3LgMJzAogNAMgNAMgNAMgNAMgNPcCCc0KIDQDIDQDIDQDIDQDILR/AW1Mdr87FfJyAAAAAElFTkSuQmCC" />
-  <link rel="manifest" id="pwa-manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogItin2YrYsdmGINmE2KfYqCDigKIgR3ltIFRyYWNrZXIgVjMuOCIsICJzaG9ydF9uYW1lIjogItin2YrYsdmGINmE2KfYqCIsICJzdGFydF91cmwiOiAiLi8iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgImJhY2tncm91bmRfY29sb3IiOiAiI0U5RUNFNCIsICJ0aGVtZV9jb2xvciI6ICIjM0U1QTNGIiwgImRpciI6ICJydGwiLCAibGFuZyI6ICJhciIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQVlBQUFCUzNHd0hBQUFGcVVsRVFWUjRuTzNkTzI4Y1ZSaUg4VmxydndyQ0taQ0EyQ2dFQ1lRd0JSSVNjVXNSUXVpNGxTRyt4REVoTVlndUpLU01FRjhnRkVnMHRDQkVRRUtpNGRzTXhXYkZZbWU5czU1em1YZWY1eWVOb2lTejZ6UG56UCs4c3ljbjl1alZkMTlyR3dscTNMYmUvK0phcTkwQXFTWURJRFFESURRRElMU3huNEZGWmdVUW1nRVFtZ0VRbWdFUW1nRVFtbHNoaEdZRkVKb0JFSm9CRUpvQkVKb0JFSnA3Z1lSbUJSQ2FBUkNhQVJDYUFSRGF1R244RkN3dVY0R0U1aU9RMEF5QTBBeUEwQXlBMEF5QTBGd0ZFcG9WUUdnR1FHZ0dRR2h1aFJDYUZVQm9yZ0lKelFvZ05BTWdOQU1nTkFNZ05BTWdORmVCaEdZRkVKb0JxT3p1em8zYVRVQnpLOFFnT0FhMVdBRXF1cnR6OEw5ZlZaNEJFTnBvYy91aTliZUNiM1pQenZxZkh0MnEwQkkySzREUURFQUZUNXY5VC90ejVXTUFoR1lBQ2xzMHkxc0Z5aklBUWh0dFhISVZxSlI3ZTkxbjkwL3V1Q0pVZ2hWQWFDdFZBUjQvK21YdTMyMXV2MUt3SlNjdE0vdFAxYTRDUSs3UFZGWmlMOURqUjc5Mk9HY3ltSnZiRjNNM0o2RTZZN082L1hsUytFZWdMb1BWNS93VTd1M2RMUHE2UGlMMFowcWhBM0RXem84K2FMa1ErM04wL3AyWFF6NEQvZkZELzA3ZnVKUy9mTi9mN3orTGYzejc4d1F0T1YyVS9rd3RaQVZJTVZncDN5YzZjbitHREVBVUtXYi9sTytqazhJRklQVXNFM0hXU29uZW4rRUNFRVhxV2RzcWtJY0JFTnBhMnpaTnBDT0gxRzNNTlZ2ZjM3K0o3TStjaHhWQWFHdVRmMjZQZE9TUXJuM2Yzc2d6KzA5TjNwL1RuN21QY2FZZXdQcm9pOFBhVGRBU2ZBUVNtZ0VRV3JYdkR2M2c0SERoT1IvZVdueE9Dclg2WUZVOXJUK0hOTjZ6aW44RzZOSVJ4OCt0MFRGS1krampYZlFSYUpuT1NQRTYxUlZodklzRm9POUZHWUpZb294M2tRQ2t1aGhERUVPazhYWVZTR2paOXdKRm1MVnI3MGVwZVF6ZGc0UERyTmUvRXQ4Vm9qLzdZTmp5alkrUFFFSXpBRUl6QUVJekFFTHpKOFUzTVZaRHlIS09qeFZBYVA2SG1EbisrdkczMmsxSTd2bTNMOVJ1d3VBWWdHTlc4Y2FmbWw2YlFmaVBqMEF6VnZubW4wVzV6aTRNd0JPMG00SjJ2Zk9NVzVkQXNEZERsT3ZPZVk5YUFZUm1BSVJtQUlSbUFJUm1BSVRtWGlBTm5udUJwRXdNZ05BTWdOQU1nTkFNZ05EY0M2VEJjeTlRWnMrOTlWTHRKbFJCdmU1WkJ1QUoyczFBdTk1NURNQU15azFCdWM0dS9DK1J4MHh2anI5LytyMXlTOUx6eGovSkFNemh6Y0xnWHFERzd3czBkTzRGa2pJeEFFSXpBRUl6QUVMeko4UTBUV01mREYyKzhYRVZxSEVWYU9oQ3J3SjlzTGVmKzB0b2hlVytmL3dNSUxRaUFVaVZZcXRKREpIR3UxZ0Y2SHN4M3Z5eFJCbnZvbzlBWjcwb2IvNllJb3gzOFZXZ3E3dVRpM3Q0ZEx2enVibTVDcFRXYkg4T2NieG5WZHNOV3VOaVZjOVF4OXRWSUtFWkFLRzVGYUpwbXBSOThQRG9UckwzbXVmcTdsNzJyOUZQbkh2S0NwQlk3cHR6K0RkL0xPNEZhbUt0QWtWb2E0UTJUbGtCTW5oL0o4OHNuZXQ5eVF5QTBBeEFKcWxuYTJmL1BNSUY0TnliRzROK3Yyam8vUmt1QUpHa21yV2QvZk5aYTl2SnAvWkl4L3BXbWxsbWZXc2plMXRUc0QvekhXRXJRTjlCU3pYb2kxeTUzbS8yN3Z2NnJxTDBaMnBoQTlBMForLzBxSU9WRzdFLzE1cW1iU0lmNjF2bmw3cmd5ZmxsMjNqbCt1NVNiWnlhdk03K3pIbXN4RGZIblE3YVB6Ly91ZkFjTFVicXo5R3piN3pZMW00RXhYZGZIWFUrOTZ4VlE4dHhMOUJBT1M1bGhQNFFITTE3bjNXYjFidWVwLzRNZ05BTVFHR0xabmRuLzdJTWdOQU1RQVh6Wm5sbi8vSmNCUm9ReDZJOEswQWxsNi90bnZwN2xXRUFoRFo2NXZVWExMd1ZmZi8xbDgzbGF6dTFtNEZsQlJDYUZVQm9yZ0lKelVjZ29Sa0FvUmtBb1JrQW9Sa0FvYmtLSkRRcmdORDhDVEZDc3dJSXpRQUl6UUFJelZVZ29Wa0JoR1lBaEdZQWhHWUFoR1lBaE9ZcWtORGNDaUUwSDRHRVpnQ0VaZ0NFWmdDRTVpcVEwS3dBUWpNQVFqTUFRak1BUWpNQVFodTNMZ01KekFvZ05BTWdOQU1nTkFNZ05BTWdOUGNDQ2MwS0lEUURJRFFESURRRElEUURJTFIvQVcxTWRyODdGZkp5QUFBQUFFbEZUa1N1UW1DQyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIn0sIHsic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBZ0FBQUFJQUNBWUFBQUQwZU5UNkFBQVFFa2xFUVZSNG5PM2RTNDlsVlJuSDRkMWtmeFVERGpBcWlJcUp4b0FEakFOMDZNQWJNdzF4aGtKekV3V0pNN3lPTk1ZdmdBT05FNllTRkV3Z1R2dzJ4MEhUVU4xUTNhZXE5dGxydmUvL2VaS1RHTkpXcmQyMTlqcS90YXE2OXJVdmYvc3Jod1VBaUxJZUR0Ny9BU0ROUGFNSEFBRHNUd0FBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRS0RWMDRBQklJOFRBQUFJSkFBQUlKQUFBSUJBQWdBQUFna0FBQWdrQUFBZ2tBQUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSU5DNkxKNEhEQUJwMW9QM2Z3Q0k0MXNBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUhXdzJIMEVBQ0F2VGtCQUlCQUFnQUFBZ2tBQUFna0FBQWdrQUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQUFBSUpBQUFJSkFBQUlOQzZMSjRHQkFCcG5BQUFRQ0FCQUFDQjFvUHZBQUJBSENjQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlIV3cySDBFQUNBdlRrQkFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUt0eStKM0FRTkFHaWNBQUJCSUFBQkFJQUVBQUlFRUFBQUVXZzkrQmhBQTRqZ0JBSUJBQWdBQUFna0FBQWdrQUFBZ2tBQUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSUpBQUFJQkFBZ0FBQWdrQUFBaTBIZzZqaHdBQTdNMEpBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFCSHZ0NmVkR0R3RVlSQUFBUUNBQkFLRnU3djZkQWtBbUFRQUFnYTQ5OUsySC9Tb2dDUFBhMDg5LzVMLzkrSmN2RFJnSk1Jb1RBQUFJSkFBZ3pNZnQvdS8wMzRHZUJBQUFCQklBRU9SdXUzeW5BSkJEQUFCQUlBRUFJWTdkM1RzRmdBenJ3VDhDQkc1alhZRCtuQUJBZ0Y4L2M3RmQvVVgvUEZDUEFBQ0FRQUlBbXJ2c2J0NHBBUFFtQUFBZ2tBQ0F4cTY2aTNjS0FIMEpBQUFJSkFDZ3FhMTI3MDRCb0NjQkFBQ0JCQUEwdFBXdTNTa0E5Q01BQUNDUUFJQm1UclZiZHdvQXZRZ0FBQWdrQUtDUlUrL1NuUUpBSHdJQUFBSUpBR2hpcjkyNVV3RG9ZZlhjYitDaXJCdFFueE1BYU9BMzEvZmRsZS85K1lEdENRQUFDQ1FBb0xoUnUzR25BRkNiQUFDQVFOY2VmUHhoUDg3RFVkNSsvWjlILzluUGZmTkxKeHdKTjgyd0MzL3k1WmRHRHlHQys0K3RyYU1Id053dXN1aWM5Lyt6R01IbHVQODRwV3NQUHY1Rkp3RGM0dTNYM3p6WngvN2NOeDgrMmNkTzg1dnJMNHdld2dlZWZQbG5vNGZRaHZ1UHZUZ0I0QU9uWEhodS94d1dJcmlWKzQrOStTRkFsbVhaWi9FWitmbTZtV24zdnl6emphY2E5eDhqT0FFSU4zSWhzQnNobmZ1UGtad0FCSnRsRnpETE9LcVlkYmM5NjdobU5jdThuMlVjN0U4QWhKcnRwcDl0UEhCS3M4MzMyY2JEUGdSQW9GbHY5bG5ITlpQWmQ5bXpqMjhHczg3eldjZkY2UWlBTUxQZjVMT1BENjVpOXZrOSsvallsZ0FJVXVYbXJqTE92VlhaWFZjWjU5NnF6T3NxNCtUcVZzLzF6dkRPWDJ2ZDFHKy8vdWJ5NE9OK09ya3E2OHF0M0gvTXlBa0FGUERiWjJ2dHFxdU5GeElKZ0FEVmRoODNWUjAzbkZWMUhsY2ROOGNUQU0xVnY0bXJqMzhMVlhmVFZjZTlwZXJ6dC9yNHVUTUJBQUNCQkVCalhlcTl5M1ZjUnZWZGRQWHhYMFdYZWR2bE92Z29BUUFBZ1FRQVRLckw3cm5MZFVBM0FxQ3Bic2QyM2E2SDNyck4xMjdYd3cwQ0FDYlViZGZjN1hxZ0F3RUFBSUVFUUVOZGordTZYdGZ0dXU2V3UxN1g3YnJPMDY3WGxVd0FBRUFnQVFBVDZiNUw3bjU5VUlrQUFJQkFBZ0Fta2JJN1RybE9tTjNxdWQxVVlyNzI0T3RZazY5YkwwNEFZQUsvZXk1clY1eDJ2VEFqQVFBQWdRUUFESmE2RzA2OWJwaUZBQUNBUVBjc3kySHg2dmJxYlBUZjdiYXY5RjN3amVzZi8zVncveDFyOU4rdDE1YXZkUUdHK2RIUFh4dzlCQ0NVYndFQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVDZzFmT2RyKzczejcrNDZjZjc0VXZiZnJ4T3pGY1k1NnIzbjdWeUxuNFY4Q1Z0UFpIUCs5Z21PRkNadFhKZUF1Q0NUam1aNy9UNVRHNmdFbXZsL0FUQWtmYWV6T2Q5ZnBNYm1KbTFzZzQvQkhpRTBSUDZySm5HQW5EV1RPdlRUR09abFFDNGc5OC8vK0tVazJqR01RRzVySlUxQ1lCenpENXhacjNoZ0N5enIwUFd5dk1KZ0k5UmFiSlVHaXZRUzZYMXA5Slk5eUlBQUNDUUFMaE54VXFzT0dhZ3RvcnJUc1V4bjVJQU9LUHk1S2c4ZHFDV3l1dE41YkZ2VFFBQVFDQUI4TDRPVmRqaEdvQzVkVmhuT2x6REZnUUFBQVFTQUV1dkd1eDBMY0JjT3Ewdm5hN2xzZ1FBQUFSYVBWK2RTc3hYWUN2cDYwbjhDY0FmWG5oeDlCQUFHQ0I5L1k4UEFBQkl0QzVMK0JrSXhaaXZ3Slp5MXhRbkFBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVJhMDUrSFRDM21LN0NsNURYRkNRQUFCQklBQUJCSUFBQkFJQUVBQUlIVzBRT0FQYjM3dDdkR0Q0SEpmZm9iWHhnOUJOaUZBS0E5Yi9wY3hObjVJZ2JvVEFEUWxqZCtydXJtSEJJQ2RDUUFhTWNiUDFzVEFuVGtod0JweFpzL3AyUiswWWtBb0lWMy8vYVd4WmxkbUdkMElRQW96NExNM2dRbkhRZ0FTck1JTTVMNVIyVUNBQUFDQ1FES3N2dGlCdVloVlFrQVNyTG9NaFB6a1lyVzVHY2hVNC81eXF6TXpacVN2MjczTE10aHlYNVJ5MkY1Nys5Mlc4em54cnkwcHRReitqMW8zTXUzQUFBZ2tBQ2dsUGYrL3EvUlE0QnptWjlVSWdBQUlKQUFBSUJBQWdBQUFna0FBQWdrQUFBZ2tBQUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUl0Q1kvQ3htQWJNbnZnVTRBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSUpBQUFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUtDVVQzMzk4Nk9IQU9jeVA2bGtYWmJnWnlGU2tQbkt6TXpQZW5LL1ptdnlzNUNwNTNCWWx2c2ZlMmo1N3ovK1BYb29jSXY3SDN0bzlCQzRoT1QzUU44Q0FJQkFBb0NTN0xhWWlmbElSUUtBc2l5NnpNQThwQ29CUUdrV1gwWXkvNmhNQUFCY2dqZC9xaE1BbEdjaFptL21IQjBJQUZxNC83R0hMTXJzd2p5akN3RkFLeFpuVHNuOG9wTjE5QUJnYXpjWGFiOHNpSzE0NDZjakFVQmJRb0NyOHNaUFp3S0E5czR1NG1LQXUvR21Ud29CUUJTTE84QU5mZ2dRQUFJSkFBQUlKQUFBSU5DYS9DeGs2akZmZ1MwbHJ5bE9BQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBZ2tBQUFpMExrdndreEFveUh3RnRwUzdwamdCQUlCQUFnQUFBcTNKejBKZWxtVjU0dnF6eXg5Zi9zWG9ZWENrOVBrS2JPZUo2OCtPSHNKUVRnQUFJSkFBQUlCQUFtRHBkUXpVNlZxQXVYUmFYenBkeTJVSkFBQUlKQURlMTZFR08xd0RNTGNPNjB5SGE5aUNBQUNBUUFMZ2pNcFZXSG5zUUMyVjE1dktZOSthQUxoTnhjbFJjY3hBYlJYWG5ZcGpQaVVCOERFcVRaSktZd1Y2cWJUK1ZCcnJYZ1JBWVNZMHdOMVpLeitlQURqSDdCTm05dkVCR1daZmkyWWYzMGdDNEE2ZXVQN3NsSk5ueGpFQnVheVZOUW1BSTh3MGlXWWFDOEJaTTYxUE00MWxWdXZvQVZSeGN6S05lbktneVF4VVlLMnNRd0JjME42VDIyUUdLckpXem0vMWZQWEwrY0V6SDA2MlA3Mnk3UVEvKzdHNWxma0s0MXptL3JOV3pzc0p3QVpNUW9DN3MxYk94UThCQWtBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCRElMd0tDZ2JiK3pXZ1YrZVV3TU1ZOXkzSll2THE5T2h2OWQ3dnQ2d2ZQWE4vNDc2ZVdHOWMvL3V2Zy9qdlc2TDlicnkxZnZnVUFBSUVFQUF5V2VncVFldDB3Q3dFQUFJRUVBRXdnYlRlY2RyMHdvOVh6MWFuRWZPM0IxN0VtWDdkZW5BREFKTDcvZE1hdU9PVTZZWFlDQUFBQ0NRQ1lTUGZkY2Zmcmcwb0VBQUFFRWdBd21hNjc1SzdYQlZVSmdJWSsrYlVIUncvaEpMcGVGNzEwbmFkZHJ5dVpBSUFKZGRzdGQ3c2U2RUFBQUVBZ0FkQlV0K082YnRkempDNjc1aTdYY1JIZDVtdTM2K0VHQVFBQWdRUUFUS3o2N3JuNitLRXpBZEJZbDJPN0x0ZEJsaTd6dHN0MThGRUNBQ1pYZFJkZGRkeVFRZ0EwVjczZXE0K2ZiTlhuYi9YeGMyY0NJRURWbTdqcXVFK2gybTY2Mm5oUHFlbzhyanB1anJkNnZqT3pNamZyOHJXcno5ZXdQeWNBSWU1N3RGYk5WeHZ2SHI3MzB4cTc2aXJqM0ZPMStWeHR2RnlPQUFoUzVhYXVNazY0aUNyenVzbzR1VG9CRUdiMm0zdjI4WTAyKys1Njl2R05OdnY4bm4xOGJFc0FCSnIxSnA5MVhMQ2xXZWY1ck9QaWRBUkFxTmx1OXRuR003TlpkOW16am10R3M4MzMyY2JEUGdSQXNGbHUrbG5HQVh1YVpkN1BNZzcyZCszZVJ4N3dqejFZL3ZmR083dC9UZ3ZQMWZ6NTFaZEhEK0VEZHY5WDQvNWpCQ2NBTE11eS8ySmc4WUVQdWY4WTRkcTlqM3pXQ1FDMytOOGIvem5aeDc3djBRZE85ckVUL2ZuVlYwWVBZZm5lVDU4WlBZUlczSC9zWlIwOUFPWnpkcEhZWWpHeTZNRHgzSC9zeFFrQVI3dklZbVRSMmMvSVV3QzcvLzI0LzlpYUV3Q09abEdCY2R4L2JNMFBBVUp4bzNiaGR2OVFtd0FBZ0VBQ0FCclllemR1OXcvMXJaNzVERnlVZFFQcWN3SUFUWHozSi92c3l2ZjZQTUJwQ1FBQUNDUUFvSkZUNzg3dC9xRVBBUUFBZ1FRQU5IT3FYYnJkUC9RaUFBQWdrQUNBaHJiZXJkdjlRejhDQUFBQ0NRQm9hcXRkdTkwLzlDUUFBQ0NRQUlER3JycDd0L3VIdmdRQUFBUVNBTkRjWlhmeGR2L1Ftd0FBZ0VBQ0FBSmNkRGR2OXcvOXJaN3JEZHpPdWdEOU9RR0FFTjk1NnJoZC9iRi9EcWhOQUFCQUlBRUFRZTYydTdmN2h4d0NBQUFDQ1FBSWM5NHUzKzRmc2dnQUFBaDA3Uk5mL1l4LzhBT0IvdktyWDM3d3Y3L3oxTk1EUndLTTRBUUFBQUlKQUFoMWM5ZHY5dytaQkFBQUJQSXpBQUFReUFrQUFBUVNBQUFRU0FBQVFDQUJBQUNCVnMvOUJvQThUZ0FBSUpBQUFJQkFBZ0FBQWdrQUFBZ2tBQUFna0FBQWdFQUNBQUFDQ1FBQUNDUUFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBcTJIdytnaEFBQjdjd0lBQUlFRUFBQUVFZ0FBRUVnQUFFQ2dkVm44RkNBQXBIRUNBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFSYUQzNFRNQURFY1FJQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUdnOUhFWVBBUURZbXhNQUFBZ2tBQUFnMExvc3ZnY0FBR21jQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQm9QWGdXRUFERWNRSUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVHZzlIRVlQQVFEWTI3b3NDZ0FBMHZnV0FBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFR2c5ZUJvd0FNUnhBZ0FBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVE2UDhuYzFoZFNwRlN2QUFBQUFCSlJVNUVya0pnZ2c9PSIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIn1dLCAiZGVzY3JpcHRpb24iOiAi2KrYt9io2YrZgiDZiNmK2Kgg2YXYqtmD2KfZhdmEINmE2KXYr9in2LHYqSDYp9mE2KrZhdin2LHZitmGINin2YTYsdmK2KfYttmK2Kkg2YjYp9mE2KXYrdmF2KfYoSDZiNiq2KrYqNi5INin2YTYqti32YjYsSDZgdmKINin2YTZhtin2K/ZiiIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdC1wcmltYXJ5IiwgInNjb3BlIjogIi4vIn0=" />
+  <meta name="application-name" content="ايرن لاب" />
+  <link id="pwaIconLink" rel="icon" type="image/png" href="" />
+  <link id="pwaAppleTouchIcon" rel="apple-touch-icon" href="" />
+  <link id="pwaManifestLink" rel="manifest" href="data:application/manifest+json,{}" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -387,7 +388,7 @@
         <div class="min-w-0 flex-1">
           <div class="flex items-center gap-2 flex-wrap">
             <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">ايرن لاب <span class="text-slate-500 dark:text-slate-400 font-semibold text-xs sm:text-sm">• Gym Tracker</span></h1>
-            <span lang="en" dir="ltr" class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30 tabular-nums shrink-0">V3.8</span>
+            <span lang="en" dir="ltr" class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30 tabular-nums shrink-0">V3.9</span>
           </div>
           <p id="header-date-label" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate"></p>
         </div>
@@ -1201,7 +1202,7 @@
 
       function createFreshState() {
         return {
-          version: '3.8',
+          version: '3.9',
           setupCompleted: false,
           selectedSplit: 'ppl',
           preferredCardio: 'treadmill',
@@ -1343,7 +1344,7 @@
         const isDark = state.settings.theme !== 'light';
         document.documentElement.classList.toggle('dark', isDark);
         const metaTheme = document.getElementById('meta-theme-color');
-        if (metaTheme) metaTheme.setAttribute('content', isDark ? '#090B10' : '#FFFFFF');
+        if (metaTheme) metaTheme.setAttribute('content', isDark ? '#0E0B1D' : '#3E5A3F');
 
         const iconWrap = document.getElementById('theme-icon-wrap');
         const label = document.getElementById('theme-label');
@@ -1396,33 +1397,101 @@
         return s;
       }
 
-      // ---- PWA Installability (Samsung Internet / Chrome / GitHub Pages) ----
+      // ---- Dynamic PWA Installability (Same engine as Maghnam for Samsung Internet WebAPK / Chrome / iOS) ----
       let deferredInstallPrompt = null;
       let isStandalonePWA = false;
 
-      function setupInstallablePWA() {
+      function initDynamicPwa() {
         try {
           isStandalonePWA = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-          if (window.location.protocol === 'https:' || window.location.protocol === 'http:') {
-            const linkEl = document.getElementById('pwa-manifest');
-            if (linkEl && linkEl.href && linkEl.href.includes('base64,')) {
-              const b64 = linkEl.href.split('base64,')[1];
-              const bin = atob(b64);
-              const bytes = new Uint8Array(bin.length);
-              for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-              const parsed = JSON.parse(new TextDecoder().decode(bytes));
-              const pageUrl = window.location.origin + window.location.pathname;
-              const scopeUrl = window.location.origin + window.location.pathname.replace(/[^/]*$/, '');
-              parsed.id = pageUrl;
-              parsed.start_url = pageUrl;
-              parsed.scope = scopeUrl;
-              const blob = new Blob([JSON.stringify(parsed)], { type: 'application/manifest+json' });
-              linkEl.href = URL.createObjectURL(blob);
-            }
-            if ('serviceWorker' in navigator) {
-              navigator.serviceWorker.register('./sw.js').catch(() => {});
-            }
-          }
+          const makeIronLabIcon = (size) => {
+            const c = document.createElement('canvas');
+            c.width = size;
+            c.height = size;
+            const ctx = c.getContext('2d');
+            const r = size * 0.22;
+            const grad = ctx.createLinearGradient(0, 0, size, size);
+            grad.addColorStop(0, '#3E5A3F');
+            grad.addColorStop(1, '#1E3A2E');
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.moveTo(r, 0); ctx.lineTo(size - r, 0);
+            ctx.quadraticCurveTo(size, 0, size, r);
+            ctx.lineTo(size, size - r);
+            ctx.quadraticCurveTo(size, size, size - r, size);
+            ctx.lineTo(r, size);
+            ctx.quadraticCurveTo(0, size, 0, size - r);
+            ctx.lineTo(0, r);
+            ctx.quadraticCurveTo(0, 0, r, 0);
+            ctx.closePath();
+            ctx.fill();
+
+            const drawRoundRect = (x, y, w, h, rad, color) => {
+              ctx.fillStyle = color;
+              ctx.beginPath();
+              ctx.moveTo(x + rad, y);
+              ctx.lineTo(x + w - rad, y);
+              ctx.quadraticCurveTo(x + w, y, x + w, y + rad);
+              ctx.lineTo(x + w, y + h - rad);
+              ctx.quadraticCurveTo(x + w, y + h, x + w - rad, y + h);
+              ctx.lineTo(x + rad, y + h);
+              ctx.quadraticCurveTo(x, y + h, x, y + h - rad);
+              ctx.lineTo(x, y + rad);
+              ctx.quadraticCurveTo(x, y, x + rad, y);
+              ctx.closePath();
+              ctx.fill();
+            };
+
+            const s = size / 48;
+            drawRoundRect(6 * s, 18 * s, 5 * s, 12 * s, 2 * s, '#C7CBB8');
+            drawRoundRect(37 * s, 18 * s, 5 * s, 12 * s, 2 * s, '#C7CBB8');
+            drawRoundRect(11 * s, 14 * s, 5 * s, 20 * s, 2.5 * s, '#FFFFFF');
+            drawRoundRect(32 * s, 14 * s, 5 * s, 20 * s, 2.5 * s, '#FFFFFF');
+            drawRoundRect(16 * s, 21.5 * s, 16 * s, 5 * s, 2 * s, '#FFFFFF');
+
+            ctx.fillStyle = '#C7CBB8';
+            ctx.beginPath();
+            ctx.moveTo(24 * s, 11 * s);
+            ctx.lineTo(27 * s, 17 * s);
+            ctx.lineTo(21 * s, 17 * s);
+            ctx.closePath();
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.moveTo(24 * s, 37 * s);
+            ctx.lineTo(21 * s, 31 * s);
+            ctx.lineTo(27 * s, 31 * s);
+            ctx.closePath();
+            ctx.fill();
+
+            return c.toDataURL('image/png');
+          };
+
+          const i180 = makeIronLabIcon(180);
+          const i192 = makeIronLabIcon(192);
+          const i512 = makeIronLabIcon(512);
+          const iconLink = document.getElementById('pwaIconLink');
+          const appleLink = document.getElementById('pwaAppleTouchIcon');
+          const manifestLink = document.getElementById('pwaManifestLink');
+          if (iconLink) iconLink.href = i192;
+          if (appleLink) appleLink.href = i180;
+
+          const manifest = {
+            name: 'ايرن لاب • Gym Tracker V3.9',
+            short_name: 'ايرن لاب',
+            start_url: window.location.href,
+            display: 'standalone',
+            background_color: '#E9ECE4',
+            theme_color: '#3E5A3F',
+            dir: 'rtl',
+            lang: 'ar',
+            icons: [
+              { src: i192, sizes: '192x192', type: 'image/png' },
+              { src: i512, sizes: '512x512', type: 'image/png' }
+            ]
+          };
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+          if (manifestLink) manifestLink.href = URL.createObjectURL(blob);
         } catch (e) {}
       }
 
@@ -1455,54 +1524,22 @@
         openInstallGuideModal();
       }
 
-      function downloadCompanionSW() {
-        const swCode = [
-          "const CACHE_NAME = 'ironlab-gym-v3-8';",
-          "self.addEventListener('install', (e) => { self.skipWaiting(); });",
-          "self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); });",
-          "self.addEventListener('fetch', (e) => {",
-          "  if (e.request.method !== 'GET') return;",
-          "  e.respondWith(fetch(e.request).catch(() => caches.match(e.request)));",
-          "});"
-        ].join('\n');
-        downloadFile('sw.js', swCode, 'application/javascript');
-        showToast('تم تحميل sw.js — ارفعه بجانب ملف HTML في GitHub لتفعيل زر التنزيل المباشر في Samsung Internet', 'success');
-      }
-
       function openInstallGuideModal() {
-        openModal('تثبيت التطبيق على الجوال (PWA)', `
-          <div class="space-y-3.5 text-right">
+        openModal('تثبيت تطبيق ايرن لاب', `
+          <div class="space-y-3 text-right">
             <div class="app-subtle rounded-2xl border p-3.5">
-              <div class="text-xs font-black text-emerald-700 dark:text-emerald-400 mb-1.5 flex items-center gap-1.5">
-                <i data-lucide="smartphone" class="w-4 h-4"></i>
-                <span>متصفح Samsung Internet (أندرويد):</span>
-              </div>
-              <ol class="text-xs text-slate-700 dark:text-slate-200 space-y-1.5 leading-relaxed list-decimal pr-4">
-                <li>اضغط على زر القائمة <strong>(≡)</strong> أسفل المتصفح، أو أيقونة <strong>التنزيل (↓)</strong> في شريط العنوان إن ظهرت.</li>
-                <li>اختر <strong>إضافة الصفحة إلى (Add page to)</strong> ثم <strong>الشاشة الرئيسية (Home screen)</strong> أو <strong>تثبيت التطبيق</strong>.</li>
-                <li>لتفعيل أيقونة التنزيل المباشرة في شريط العنوان عند الرفع على <strong>GitHub Pages</strong>، ارفع ملف <strong>sw.js</strong> في نفس المجلد مع ملف الـ HTML.</li>
-              </ol>
+              <p class="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 mb-1">على الجوال (Samsung Internet / Chrome / Safari):</p>
+              <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">اضغط على أيقونة التثبيت في شريط المتصفح أو من القائمة اختر <strong>إضافة إلى الشاشة الرئيسية</strong> أو <strong>تثبيت التطبيق</strong> ليُثبّت كبرنامج مستقل بشعار ايرن لاب بدون حواف المتصفح.</p>
             </div>
             <div class="app-subtle rounded-2xl border p-3.5">
-              <div class="text-xs font-black text-sky-700 dark:text-sky-400 mb-1.5 flex items-center gap-1.5">
-                <i data-lucide="globe" class="w-4 h-4"></i>
-                <span>Chrome (أندرويد) أو Safari (آيفون):</span>
-              </div>
-              <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
-                في <strong>Chrome</strong>: القائمة (⋮) ← <strong>تثبيت التطبيق</strong>.<br/>
-                في <strong>Safari</strong>: زر المشاركة (⬆️) ← <strong>إضافة إلى الشاشة الرئيسية</strong>.
-              </p>
+              <p class="text-xs font-extrabold text-sky-700 dark:text-sky-400 mb-1">على الكمبيوتر:</p>
+              <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">اضغط على أيقونة التثبيت في شريط العنوان أعلى المتصفح لتشغيله كبرنامج مستقل على سطح المكتب.</p>
             </div>
-            <div class="flex items-center justify-between gap-2 pt-1 flex-wrap">
-              <button type="button" id="btn-modal-dl-sw" class="px-3.5 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/35 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold inline-flex items-center gap-1.5 transition">
-                <i data-lucide="download" class="w-3.5 h-3.5"></i>
-                <span>تحميل ملف sw.js لـ GitHub</span>
-              </button>
-              <button type="button" id="btn-close-install-guide" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200">حسناً</button>
+            <div class="flex justify-end pt-1">
+              <button type="button" id="btn-close-install-guide" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white text-xs font-black">فهمت</button>
             </div>
           </div>
         `, { compact: true });
-        document.getElementById('btn-modal-dl-sw').addEventListener('click', downloadCompanionSW);
         document.getElementById('btn-close-install-guide').addEventListener('click', closeModal);
       }
 
@@ -3445,16 +3482,10 @@
                 </div>
               </div>
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              <button type="button" id="btn-settings-install-pwa" class="p-3 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-white font-black text-xs flex items-center justify-center gap-2 shadow-md shadow-emerald-500/20 active:scale-95 transition">
-                <i data-lucide="download" class="w-4 h-4"></i>
-                <span>${deferredInstallPrompt ? 'تثبيت التطبيق الآن (مباشر)' : 'تثبيت / خطوات إضافة للشاشة الرئيسية'}</span>
-              </button>
-              <button type="button" id="btn-settings-dl-sw" class="p-3 rounded-2xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/35 text-sky-700 dark:text-sky-300 font-extrabold text-xs flex items-center justify-center gap-2 active:scale-95 transition">
-                <i data-lucide="file-code-2" class="w-4 h-4"></i>
-                <span>تحميل ملف sw.js لـ GitHub Pages</span>
-              </button>
-            </div>
+            <button type="button" id="btn-settings-install-pwa" class="w-full p-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-white font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md shadow-emerald-500/20 active:scale-95 transition">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              <span>${deferredInstallPrompt ? 'تثبيت التطبيق الآن على الجهاز' : 'تثبيت التطبيق على الشاشة الرئيسية'}</span>
+            </button>
           </section>
 
           <!-- Permanent Device Storage Status Card -->
@@ -3601,9 +3632,6 @@
 
         const settingsInstallBtn = document.getElementById('btn-settings-install-pwa');
         if (settingsInstallBtn) settingsInstallBtn.addEventListener('click', triggerPWAInstall);
-
-        const settingsSwBtn = document.getElementById('btn-settings-dl-sw');
-        if (settingsSwBtn) settingsSwBtn.addEventListener('click', downloadCompanionSW);
 
         const forceSaveBtn = document.getElementById('btn-force-save-now');
         if (forceSaveBtn) {
@@ -4890,7 +4918,7 @@
         } catch (e) {
           document.getElementById('header-date-label').textContent = 'متتبع التمارين الذكي';
         }
-        setupInstallablePWA();
+        initDynamicPwa();
         requestPersistentStorage();
         restoreFromIDBIfNeeded();
         applyTheme();
