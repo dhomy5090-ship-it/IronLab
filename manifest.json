@@ -1,0 +1,27 @@
+{
+  "name": "ايرن لاب • Gym Tracker V4.3",
+  "short_name": "ايرن لاب",
+  "description": "تطبيق ويب متكامل لإدارة التمارين الرياضية والإحماء وتتبع التطور في النادي",
+  "start_url": "/IronLab/index.html",
+  "scope": "/IronLab/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#E9ECE4",
+  "theme_color": "#3E5A3F",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
