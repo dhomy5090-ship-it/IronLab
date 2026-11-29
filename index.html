@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>ايرن لاب • Gym Tracker V4.2</title>
+  <title>ايرن لاب • Gym Tracker V4.3</title>
   <meta name="description" content="تطبيق ويب متكامل لإدارة التمارين الرياضية والإحماء وتتبع التطور في النادي" />
   <meta name="theme-color" id="meta-theme-color" content="#3E5A3F" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -11,9 +11,10 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="ايرن لاب" />
   <meta name="application-name" content="ايرن لاب" />
-  <link id="pwaIconLink" rel="icon" type="image/png" href="" />
-  <link id="pwaAppleTouchIcon" rel="apple-touch-icon" href="" />
-  <link id="pwaManifestLink" rel="manifest" href="data:application/manifest+json,{}" />
+  <link id="pwaIconLink" rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
+  <link id="pwaAppleTouchIcon" rel="apple-touch-icon" sizes="180x180" href="./icon-192.png" />
+  <link id="pwaManifestLink" rel="manifest" href="./manifest.json" />
   <script>
     (function () {
       window.__ironLabInstallPrompt = null;
@@ -22,94 +23,6 @@
         window.__ironLabInstallPrompt = e;
         window.dispatchEvent(new CustomEvent('ironlab:installready'));
       });
-      try {
-        function makeIronLabIcon(size) {
-          var c = document.createElement('canvas');
-          c.width = size; c.height = size;
-          var ctx = c.getContext('2d');
-          var r = size * 0.22;
-          var grad = ctx.createLinearGradient(0, 0, size, size);
-          grad.addColorStop(0, '#3E5A3F');
-          grad.addColorStop(1, '#1E3A2E');
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.moveTo(r, 0); ctx.lineTo(size - r, 0);
-          ctx.quadraticCurveTo(size, 0, size, r);
-          ctx.lineTo(size, size - r);
-          ctx.quadraticCurveTo(size, size, size - r, size);
-          ctx.lineTo(r, size);
-          ctx.quadraticCurveTo(0, size, 0, size - r);
-          ctx.lineTo(0, r);
-          ctx.quadraticCurveTo(0, 0, r, 0);
-          ctx.closePath();
-          ctx.fill();
-
-          function rr(x, y, w, h, rad, col) {
-            ctx.fillStyle = col;
-            ctx.beginPath();
-            ctx.moveTo(x + rad, y);
-            ctx.lineTo(x + w - rad, y);
-            ctx.quadraticCurveTo(x + w, y, x + w, y + rad);
-            ctx.lineTo(x + w, y + h - rad);
-            ctx.quadraticCurveTo(x + w, y + h, x + w - rad, y + h);
-            ctx.lineTo(x + rad, y + h);
-            ctx.quadraticCurveTo(x, y + h, x, y + h - rad);
-            ctx.lineTo(x, y + rad);
-            ctx.quadraticCurveTo(x, y, x + rad, y);
-            ctx.closePath();
-            ctx.fill();
-          }
-
-          var s = size / 48;
-          rr(6 * s, 18 * s, 5 * s, 12 * s, 2 * s, '#C7CBB8');
-          rr(37 * s, 18 * s, 5 * s, 12 * s, 2 * s, '#C7CBB8');
-          rr(11 * s, 14 * s, 5 * s, 20 * s, 2.5 * s, '#FFFFFF');
-          rr(32 * s, 14 * s, 5 * s, 20 * s, 2.5 * s, '#FFFFFF');
-          rr(16 * s, 21.5 * s, 16 * s, 5 * s, 2 * s, '#FFFFFF');
-
-          ctx.fillStyle = '#C7CBB8';
-          ctx.beginPath();
-          ctx.moveTo(24 * s, 11 * s); ctx.lineTo(27 * s, 17 * s); ctx.lineTo(21 * s, 17 * s);
-          ctx.closePath(); ctx.fill();
-          ctx.beginPath();
-          ctx.moveTo(24 * s, 37 * s); ctx.lineTo(21 * s, 31 * s); ctx.lineTo(27 * s, 31 * s);
-          ctx.closePath(); ctx.fill();
-          return c.toDataURL('image/png');
-        }
-        var i180 = makeIronLabIcon(180);
-        var i192 = makeIronLabIcon(192);
-        var i512 = makeIronLabIcon(512);
-        var iconEl = document.getElementById('pwaIconLink');
-        var appleEl = document.getElementById('pwaAppleTouchIcon');
-        if (iconEl) iconEl.href = i192;
-        if (appleEl) appleEl.href = i180;
-
-        var manifest = {
-          name: 'ايرن لاب - Gym Tracker',
-          short_name: 'ايرن لاب',
-          start_url: window.location.href,
-          display: 'standalone',
-          background_color: '#E9ECE4',
-          theme_color: '#3E5A3F',
-          dir: 'rtl',
-          lang: 'ar',
-          icons: [
-            { src: i192, sizes: '192x192', type: 'image/png' },
-            { src: i512, sizes: '512x512', type: 'image/png' }
-          ]
-        };
-        var blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
-        var oldLink = document.getElementById('pwaManifestLink');
-        var freshLink = document.createElement('link');
-        freshLink.id = 'pwaManifestLink';
-        freshLink.rel = 'manifest';
-        freshLink.href = URL.createObjectURL(blob);
-        if (oldLink && oldLink.parentNode) {
-          oldLink.parentNode.replaceChild(freshLink, oldLink);
-        } else {
-          document.head.appendChild(freshLink);
-        }
-      } catch (e) {}
     })();
   </script>
 
@@ -486,7 +399,7 @@
         <div class="min-w-0 flex-1">
           <div class="flex items-center gap-2 flex-wrap">
             <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">ايرن لاب <span class="text-slate-500 dark:text-slate-400 font-semibold text-xs sm:text-sm">• Gym Tracker</span></h1>
-            <span lang="en" dir="ltr" class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30 tabular-nums shrink-0">V4.2</span>
+            <span lang="en" dir="ltr" class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30 tabular-nums shrink-0">V4.3</span>
           </div>
           <p id="header-date-label" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate"></p>
         </div>
@@ -1300,7 +1213,7 @@
 
       function createFreshState() {
         return {
-          version: '4.2',
+          version: '4.3',
           setupCompleted: false,
           selectedSplit: 'ppl',
           preferredCardio: 'treadmill',
